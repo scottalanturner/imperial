@@ -8,12 +8,14 @@ Every activity in the class uses this one made-up job: a new elementary school, 
 
 | File | What it is | Used in |
 |---|---|---|
-| [01 Project Summary](<01 Project Summary.docx>) | One-page overview: owner, size, schedule, key people, open items | Activity 5 and later |
-| [02 Rough Notes for Subcontractor Email](<02 Rough Notes for Subcontractor Email.txt>) | The superintendent's quick phone notes for an email | Activity 2 |
-| [03 Superintendent Notes Dec 10](<03 Superintendent Notes Dec 10.txt>) | A rambling voice memo about the day on site | Activity 7 |
-| [04 Spec 23 74 13 Packaged Rooftop Units](<04 Spec 23 74 13 Packaged Rooftop Units.pdf>) | A short spec section for the rooftop units | Activity 6 |
+| [01 Project Summary](<01 Project Summary.docx>) | One-page overview: owner, size, schedule, key people, open items | Module 1, Activity 5, and later |
+| [02 Rough Notes for Subcontractor Email](<02 Rough Notes for Subcontractor Email.txt>) | The superintendent's quick phone notes for an email | Module 1, Activity 2 |
+| [03 Superintendent Notes Dec 10](<03 Superintendent Notes Dec 10.txt>) | A rambling voice memo about the day on site | Module 1, Activity 7; Module 2, Activity 2 |
+| [04 Spec 23 74 13 Packaged Rooftop Units](<04 Spec 23 74 13 Packaged Rooftop Units.pdf>) | A short spec section for the rooftop units | Module 1, Activity 6; Module 2, Activity 2 |
+| [05 OAC Meeting Transcript Dec 3](<05 OAC Meeting Transcript Dec 3.txt>) | The recorder's transcript of the December 3 owner-architect-contractor meeting | Module 2, Activity 1 |
+| [06 Text from Hartline Mechanical](<06 Text from Hartline Mechanical.png>) | A screenshot of a text thread from the mechanical sub about the rooftop units | Module 2, Activity 3 |
 
-More files will be added for Modules 2 and 3.
+More files will be added for Module 3.
 
 ## How to download
 

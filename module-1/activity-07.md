@@ -73,4 +73,4 @@ The AI wrote it fast. You made sure every number was real. That is the job.
 
 Before you get up, write two things on a sticky note: one thing you learned and one thing that is still unclear. Leave it on your desk.
 
-[← Activity 6](activity-06.md) · [Back to Module 1 →](README.md)
+[← Activity 6](activity-06.md) · [Back to Module 1](README.md) · [Next: Module 2, Beyond the Chat Box →](../module-2/README.md)
