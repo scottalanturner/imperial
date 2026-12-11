@@ -1,1 +1,16 @@
-# imperial
+# Intro to AI: Hands-On Class Materials
+
+Everything from the class lives here, so you can come back to it after the class ends.
+
+## What's in this folder
+
+- **Activities.** Step-by-step, hands-on exercises, grouped by module (`module-1`, `module-2`, `module-3`). Each one tells you what you need, walks you through each click, and ends with a "Go further" challenge and tips for when something doesn't work.
+- **Prompts.** Every prompt used in class, ready to copy and paste into whichever AI tool you use.
+- **Slides.** The class slides will be added here soon.
+- **Resources.** Links to tools, guides, and reading for learning more on your own.
+
+## How to use it
+
+Start with Module 1, Activity 1, and work through the activities in order. They work with any AI chat tool, so use the one your company has approved.
+
+Before you use any tool or share any information for work, check that it's allowed under your company's AI policy.
