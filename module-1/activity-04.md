@@ -1,77 +1,90 @@
-# Activity 4: Hand It the Job File
+# Activity 4: Fix the Ask
+
+**The pattern and the Bad Prompt Makeover**
 
 **Module 1: Make It Yours** · About 12 minutes
 
-Give the AI the job once. A project is a folder for one piece of work. Load the job's documents into it once, and every chat inside that project can use them.
+One pattern works on almost any task: an email, a report, a proposal section or a social post. Every prompt in this class uses it.
 
 ---
 
-## What you need
+## The pattern: Goal, Reader, Process, Check
 
-- Your company AI account
-- The whole job packet, downloaded to your laptop:
-  - [01 Project Summary](<../job-packet/01 Project Summary.docx>)
-  - [02 Rough Notes for Subcontractor Email](<../job-packet/02 Rough Notes for Subcontractor Email.txt>)
-  - [03 Superintendent Notes Dec 10](<../job-packet/03 Superintendent Notes Dec 10.txt>)
-  - [04 Spec 23 74 13 Packaged Rooftop Units](<../job-packet/04 Spec 23 74 13 Packaged Rooftop Units.pdf>)
+| Part | Ask yourself |
+|---|---|
+| **Goal** | What am I really trying to get done? |
+| **Reader** | Who reads this, and what will they decide from it? |
+| **Process** | How would an experienced person approach this? Have the AI follow those steps. |
+| **Check** | What should the AI flag for me to verify before this leaves my hands? |
 
----
-
-## What the AI knows
-
-It writes each answer fresh. It is not looking up a stored answer. It only knows three things:
-
-1. **What it learned in training,** up to a certain date. Nothing about this job.
-2. **What you give it,** like the packet you load today.
-3. **What it searches,** and only when search is turned on.
+> **Not right? Fix the ask, not just the answer.**
 
 ---
 
-## Step 1: Build the project
+## Before and after
 
-1. Find **Projects** in the side menu of your AI tool.
-2. Create a new project. Name it **School Job**.
-3. Upload every file from the job packet.
-
----
-
-## Step 2: Make sure it loaded
-
-Start a new chat **inside the project** and send this:
+**Before:**
 
 ```
-What documents do you have, and what is each one for? One line each.
+Write this email.
 ```
 
-**You should now see:** the AI list all four packet documents. If you don't, put up your "stuck" sticky note.
+The AI has to guess what a good email looks like.
+
+**After:**
+
+```
+Goal: get [the sub] to commit to finishing [the work] by [the date] without damaging the relationship.
+Reader: their project manager, who decides whether to add a crew this week.
+Process: first tell me how an experienced superintendent would approach this message. Then write it that way.
+Check: list anything you were not sure about, and anything I should confirm.
+
+[paste the rough notes]
+```
 
 ---
 
-## Go further: give the project a rule
+## A habit for big asks
 
-Add this to the project's instructions:
+End a big ask with this line:
 
 ```
-Always name the document and section you got an answer from. If the documents do not answer the question, say so instead of guessing.
+Ask me any questions you need answered before you start.
 ```
 
-This pays off in Activity 5: answers will point to a document and section, which makes checking fast.
+The AI asks for what it's missing instead of guessing.
+
+---
+
+## Bad Prompt Makeover
+
+**Everyone, about 4 minutes.** Pick one bad prompt. Rewrite it using Goal, Reader, Process and Check. Run both versions and compare the answers.
+
+| | Bad prompt |
+|---|---|
+| A | Write an RFI about the slab. |
+| B | Summarize this meeting. |
+| C | Make a post about the school. |
+| D | Is this schedule OK? |
+
+> **Watch out for D.** "Is this OK?" invites a yes. AI tends to agree with you. Ask it to find problems instead.
+
+---
+
+## Go further: let the AI fix the ask
+
+```
+Here is a weak prompt: [paste one of the bad prompts]. Rewrite it so you would give the best possible answer. Then list what you added and why each part helps.
+```
+
+Compare what it added with what you added. What did it think of that you did not?
 
 ---
 
 ## The point
 
-One project per job, proposal or piece of work. Organize by the work, not by the tool.
+The AI cannot read your mind. The answer is only as good as the ask.
 
 ---
 
-## If it doesn't work
-
-- **You don't see Projects.** Your account may not have it. Attach the packet files directly to a new chat for each activity instead.
-- **A file won't upload.** Try one file at a time. If a file still fails, open it, copy the text, and paste it into the chat.
-
-> **Policy check:** For real jobs, use your company account only, and check which documents are allowed in. Bids and contracts are the ones to ask about.
-
----
-
-[← The Pattern](the-pattern.md) · [Next: Activity 5, Ask the Spec, Then Prove It →](activity-05.md)
+[← Activity 3](activity-03.md) · [Next: Activity 5, Hand It the Job File →](activity-05.md)

@@ -1,76 +1,67 @@
-# Activity 6: Ramble to Report
+# Activity 6: Ask the Spec, Then Prove It
 
-**Module 1: Make It Yours** · About 12 minutes
+**Module 1: Make It Yours** · About 8 minutes
 
-Talk through your day and get a daily report back. The owner's rep reads the daily report to decide one thing: are we on schedule for August?
+Ask the AI a real question about the job. Then make it show its work. This is the first time the AI hands you a fact that could be wrong, so this is where checking starts.
 
 ---
 
 ## What you need
 
-- Your **School Job** project from Activity 4
-- One of these:
-  - **Talk.** Use your voice from Activity 1 and talk through the day as if you walked the site.
-  - **Paste.** Rather not talk out loud? Use [03 Superintendent Notes Dec 10](<../job-packet/03 Superintendent Notes Dec 10.txt>).
+- Your **School Job** project from Activity 5, with the packet loaded
+- The spec file open on your laptop: [04 Spec 23 74 13 Packaged Rooftop Units](<../job-packet/04 Spec 23 74 13 Packaged Rooftop Units.pdf>)
 
 ---
 
-## Step 1: Use all four parts of the pattern
+## Step 1: Ask
 
-Start a new chat in your School Job project. Copy this prompt, then talk or paste your notes where it says, and send.
+Start a new chat in your School Job project and send this:
 
 ```
-Goal: a daily report for today on the school job.
-Reader: the owner's rep, who reads it to judge whether we are on schedule for the August opening.
-Process: first list what a good daily report covers (weather, crew counts, work done, deliveries, problems, safety). Then write it in that order.
-Check: at the end, list every number in the report and where it came from.
-
-Here are my notes: [talk, or paste the superintendent's notes]
+What does the spec require for the rooftop units and their submittals? Name the section you got each requirement from.
 ```
-
-**You should now see:** a daily report in sections, with a list of numbers and their sources at the end.
 
 ---
 
-## Check it
+## Step 2: Have it check itself against the source
 
-Go down the number list. Any number you didn't say, or can't find in the notes, comes out.
+In the same chat, send this:
 
-> **Tip:** add up the crew counts yourself and compare the total with the sign-in sheet number in the notes. Did the AI notice they don't match?
+```
+Check your last answer against the spec. For each requirement, quote the line that supports it. If you cannot find one, mark it UNSUPPORTED.
+```
+
+---
+
+## Step 3: You check
+
+Open the spec. Go to a section the AI named. Is the requirement really there, and does it say what the AI said it says?
+
+**You should now see:** at least one requirement you confirmed with your own eyes in the spec.
 
 ---
 
 ## Go further
 
-Make it reusable for tomorrow:
-
 ```
-Turn this into a template I can reuse for tomorrow's report, with blanks in [brackets] for what changes.
+Do any two documents in this project disagree with each other? List each conflict with both sources and the section in each.
 ```
 
-Or try your whole week:
-
-```
-Here is my week, in my own words: [talk]. Turn it into an end-of-week wrap-up for my manager: five bullets on what got done, then my open questions.
-```
+Hint: there is at least one. Did the AI find it?
 
 ---
 
 ## The point
 
-The AI wrote it fast. You made sure every number was real. That is the job.
+From here on, every activity ends with a check. The AI sounds just as sure when it is wrong. A section number it can't back up is a red flag, not a detail.
 
 ---
 
 ## If it doesn't work
 
-- **The report is missing a section.** Ask for it by name: "Add a safety section."
-- **There's no number list at the end.** Ask again: "List every number in the report and where it came from."
+- **The AI says it can't find the spec.** Make sure you're chatting inside the School Job project, or attach the spec file to the chat.
+- **The answer has no section numbers.** Ask again: "Name the section for each one."
 
 ---
 
-## That's Module 1
-
-Before you get up, write two things on a sticky note: one thing you learned and one thing that is still unclear. Leave it on your desk.
-
-[← Activity 5](activity-05.md) · [Back to Module 1 →](README.md)
+[← Activity 5](activity-05.md) · [Next: Activity 7, Ramble to Report →](activity-07.md)

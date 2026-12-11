@@ -46,7 +46,7 @@ Open a **new chat** and run the Activity 2 prompt and notes again. Put the two e
 
 ## Go further
 
-- Write a second set of instructions for a different kind of work, such as proposals. Keep it in a project for that work (you'll build a project in Activity 4).
+- Write a second set of instructions for a different kind of work, such as proposals. Keep it in a project for that work (you'll build a project in Activity 5).
 - **Daily users:** run one task with your instructions turned off, then on. Old instructions go stale as the tools improve. Keep only what still helps.
 
 ---
@@ -60,4 +60,4 @@ Open a **new chat** and run the Activity 2 prompt and notes again. Put the two e
 
 ---
 
-[← Activity 2](activity-02.md) · [Next: The Pattern and the Bad Prompt Makeover →](the-pattern.md)
+[← Activity 2](activity-02.md) · [Next: Activity 4, Fix the Ask →](activity-04.md)

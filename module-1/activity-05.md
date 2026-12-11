@@ -1,67 +1,77 @@
-# Activity 5: Ask the Spec, Then Prove It
+# Activity 5: Hand It the Job File
 
-**Module 1: Make It Yours** · About 8 minutes
+**Module 1: Make It Yours** · About 12 minutes
 
-Ask the AI a real question about the job. Then make it show its work. This is the first time the AI hands you a fact that could be wrong, so this is where checking starts.
+Give the AI the job once. A project is a folder for one piece of work. Load the job's documents into it once, and every chat inside that project can use them.
 
 ---
 
 ## What you need
 
-- Your **School Job** project from Activity 4, with the packet loaded
-- The spec file open on your laptop: [04 Spec 23 74 13 Packaged Rooftop Units](<../job-packet/04 Spec 23 74 13 Packaged Rooftop Units.pdf>)
+- Your company AI account
+- The whole job packet, downloaded to your laptop:
+  - [01 Project Summary](<../job-packet/01 Project Summary.docx>)
+  - [02 Rough Notes for Subcontractor Email](<../job-packet/02 Rough Notes for Subcontractor Email.txt>)
+  - [03 Superintendent Notes Dec 10](<../job-packet/03 Superintendent Notes Dec 10.txt>)
+  - [04 Spec 23 74 13 Packaged Rooftop Units](<../job-packet/04 Spec 23 74 13 Packaged Rooftop Units.pdf>)
 
 ---
 
-## Step 1: Ask
+## What the AI knows
 
-Start a new chat in your School Job project and send this:
+It writes each answer fresh. It is not looking up a stored answer. It only knows three things:
 
-```
-What does the spec require for the rooftop units and their submittals? Name the section you got each requirement from.
-```
-
----
-
-## Step 2: Have it check itself against the source
-
-In the same chat, send this:
-
-```
-Check your last answer against the spec. For each requirement, quote the line that supports it. If you cannot find one, mark it UNSUPPORTED.
-```
+1. **What it learned in training,** up to a certain date. Nothing about this job.
+2. **What you give it,** like the packet you load today.
+3. **What it searches,** and only when search is turned on.
 
 ---
 
-## Step 3: You check
+## Step 1: Build the project
 
-Open the spec. Go to a section the AI named. Is the requirement really there, and does it say what the AI said it says?
-
-**You should now see:** at least one requirement you confirmed with your own eyes in the spec.
+1. Find **Projects** in the side menu of your AI tool.
+2. Create a new project. Name it **School Job**.
+3. Upload every file from the job packet.
 
 ---
 
-## Go further
+## Step 2: Make sure it loaded
+
+Start a new chat **inside the project** and send this:
 
 ```
-Do any two documents in this project disagree with each other? List each conflict with both sources and the section in each.
+What documents do you have, and what is each one for? One line each.
 ```
 
-Hint: there is at least one. Did the AI find it?
+**You should now see:** the AI list all four packet documents. If you don't, put up your "stuck" sticky note.
+
+---
+
+## Go further: give the project a rule
+
+Add this to the project's instructions:
+
+```
+Always name the document and section you got an answer from. If the documents do not answer the question, say so instead of guessing.
+```
+
+This pays off in Activity 6: answers will point to a document and section, which makes checking fast.
 
 ---
 
 ## The point
 
-From here on, every activity ends with a check. The AI sounds just as sure when it is wrong. A section number it can't back up is a red flag, not a detail.
+One project per job, proposal or piece of work. Organize by the work, not by the tool.
 
 ---
 
 ## If it doesn't work
 
-- **The AI says it can't find the spec.** Make sure you're chatting inside the School Job project, or attach the spec file to the chat.
-- **The answer has no section numbers.** Ask again: "Name the section for each one."
+- **You don't see Projects.** Your account may not have it. Attach the packet files directly to a new chat for each activity instead.
+- **A file won't upload.** Try one file at a time. If a file still fails, open it, copy the text, and paste it into the chat.
+
+> **Policy check:** For real jobs, use your company account only, and check which documents are allowed in. Bids and contracts are the ones to ask about.
 
 ---
 
-[← Activity 4](activity-04.md) · [Next: Activity 6, Ramble to Report →](activity-06.md)
+[← Activity 4](activity-04.md) · [Next: Activity 6, Ask the Spec, Then Prove It →](activity-06.md)
