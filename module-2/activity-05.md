@@ -85,4 +85,4 @@ Research mode saves an hour of searching. You still open the links.
 
 ## That's Module 2
 
-[← Activity 4](activity-04.md) · [Back to Module 2 →](README.md)
+[← Activity 4](activity-04.md) · [Back to Module 2](README.md) · [Next: Module 3, Make It, Check It, Share It →](../module-3/README.md)
