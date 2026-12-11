@@ -9,16 +9,17 @@ Research mode searches many sources, reads them, and writes a report with links.
 ## What you need
 
 - Your company AI account, with research mode turned on (it may be called deep research)
+- The name of someone you already know professionally: a client, an architect, a subcontractor you've worked with
 - The name of someone you will meet soon
 
 ---
 
-## Step 1: Research your instructor
+## Step 1: Research someone you know
 
-Turn on research mode and send this, with your instructor's name filled in:
+Start with someone you already know, so you can tell what the AI gets right. Turn on research mode and send this, with the blanks filled in:
 
 ```
-Goal: a one-page briefing to prepare for a meeting with [instructor's name], who teaches AI at Weatherford College.
+Goal: a one-page briefing to prepare for a meeting with [name], [their role] at [their company].
 Reader: me, reading it five minutes before the meeting.
 Process: cover their background, what they likely care about, what they may ask me, and three good questions I could ask them.
 Check: give a link for every fact.
@@ -31,16 +32,16 @@ Check: give a link for every fact.
 Many tools show a research plan before they start. Don't just click start. Read it and change it:
 
 - **Narrow the time frame.** For example: "Only the last five years."
-- **Say which sources count.** For example: "Use the college website and professional profiles. Skip forums."
+- **Say which sources count.** For example: "Use company websites and professional profiles. Skip forums."
 - **Add what you need.** For example: "Include anything they have published or presented."
 
 Then start the research. It can take a few minutes.
 
-**You should now see:** a briefing with links. Your instructor will mark what is right and what is wrong.
+**You should now see:** a briefing with links. You know this person, so mark what it got right, what it got wrong, and what it made up.
 
 ---
 
-## Step 3: Do it for someone real
+## Step 3: Do it for someone you're about to meet
 
 Run the same prompt for a real person you will meet soon: an owner's rep, an architect, a new subcontractor.
 
