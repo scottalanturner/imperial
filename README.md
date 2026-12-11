@@ -8,6 +8,7 @@ Everything from the class lives here, so you can come back to it after the class
 - **Prompts.** Every prompt used in class, ready to copy and paste into whichever AI tool you use.
 - **Slides.** The class slides will be added here soon.
 - **Resources.** Links to tools, guides, and reading for learning more on your own.
+- **[11 Power Moves](<resources/Power Moves.pdf>).** Eleven habits that get more out of any AI tool, each with a prompt to copy. Also as a [page with copy buttons](<resources/Power Moves.md>).
 
 ## How to use it
 
