@@ -73,4 +73,4 @@ Compare the three bullets with what you said. Did it keep every fact? Did it add
 
 ---
 
-[Next: Activity 2, The Blunt Email Rescue →](activity-02.md)
+[Next: Activity 2, The Rough Draft Rescue →](activity-02.md)
