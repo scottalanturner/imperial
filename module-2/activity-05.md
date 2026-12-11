@@ -85,6 +85,4 @@ Research mode saves an hour of searching. You still open the links.
 
 ## That's Module 2
 
-Before the break, look at your sticky note from Module 1. If the thing that was unclear is clear now, cross it off.
-
 [← Activity 4](activity-04.md) · [Back to Module 2 →](README.md)
