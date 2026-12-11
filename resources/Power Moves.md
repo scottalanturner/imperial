@@ -179,7 +179,3 @@ I'm going to talk through everything on my plate. Sort every item into three lis
 ```
 
 **Go further:** ask for the checklist as a page you can tick off and share.
-
----
-
-*Several of these moves are adapted from "10 Power Moves" by The (Un)common Business. The prompts are written for this class.*
