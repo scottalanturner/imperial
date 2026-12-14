@@ -6,14 +6,24 @@ You have the facts. You don't have time to write them up. In this activity you h
 
 > **Starting fresh?**
 >
-> This is the first activity. Open a new chat in your company AI account and open the job packet file **02 Rough Notes for Subcontractor Email**. That's all you need.
+> This is the first activity. Open a new chat in your company AI account. Everything else you need is on this page. No downloads.
+
+---
+
+## How copying works in this class
+
+Every gray box on these pages has a **Copy** button. Tap it, go to your AI chat, tap in the message box, and choose **Paste**. Then send.
+
+- **iPad:** tap **Copy**. In your AI app, tap the message box, then tap it again (or press and hold) and choose **Paste**.
+- **Laptop:** click **Copy**, click in the message box, and press **Ctrl + V** (Command + V on a Mac).
+
+Each box already holds the prompt **and** the job document it needs, so one copy does it all.
 
 ---
 
 ## What you need
 
 - Your company AI account, open in a new chat
-- The job packet file [02 Rough Notes for Subcontractor Email](<../job-packet/02 Rough Notes for Subcontractor Email.txt>)
 
 ---
 
@@ -25,36 +35,45 @@ You'll use these six moves all morning. Skip this table if you already know them
 |---|---|
 | **Start a new chat** | A new task. The AI starts with a clean slate. |
 | **Stay in the same chat** | You're still working on the same thing and want it to remember what came before. |
-| **Attach a file** | Look for a paperclip or a plus sign next to the message box. |
-| **Edit your prompt** | Hover over the message you sent and look for a pencil. Change it and send again. |
+| **Paste a document** | Every document for this class is already in the copy boxes. You never need to download or attach a file. |
+| **Edit your prompt** | Look for a pencil on the message you sent. Change it and send again. |
 | **Copy the answer** | Look for the copy button under the answer. |
 | **Fix a wrong answer** | Say exactly what is wrong and ask again. If it keeps going wrong, start a new chat. |
 
 ---
 
-## Step 1: Open the notes
+## Step 1: Ask for the email
 
-Open the notes file. Ray, the superintendent, typed these on his phone between site walks. Every fact is there. It is not an email yet.
+Ray, the superintendent, typed these notes on his phone between site walks. Every fact is there. It is not an email yet.
 
----
-
-## Step 2: Ask for the email
-
-Copy this prompt and paste it into the chat. Then go to the notes file, select everything from top to bottom, copy it, and paste it under the prompt. Then send.
-
-> **Tip:** to start a new line without sending, hold **Shift** and press **Enter**.
+Copy this box, paste it into the chat, and send. The prompt is at the top and Ray's notes are underneath.
 
 ```
 Turn these notes into an email to our subcontractor. Make it professional and firm. Keep every fact, date and deadline exactly as written. Do not add any promises. Include a subject line.
 
-[paste the rough notes]
+These are made-up job documents for AI training.
+
+=== DOCUMENT: 02 Rough Notes for Subcontractor Email ===
+Rough Notes for an Email to a Subcontractor
+
+Typed on Ray Delgado's phone between site walks, Thursday, December 10, 2026. He needs to turn these into an email to Tasha Brooks, project manager at Ridgeway Interiors (framing and drywall), with Dana Whitfield copied.
+
+email tasha @ ridgeway, cc dana
+
+- 2nd fl east wing behind, rooms 201-214
+- crew was 12 two wks ago, 6 yesterday. said 14 by now at OAC mtg
+- need board hung + ready by fri 12/18
+- above ceiling inspection mon 12/21. already moved it once, can't move again
+- if crew not back up by mon 12/14 we bring in 2nd crew + backcharge per art 9 of sub
+- lift of board blocking east stair again, 2nd time. it's an exit, has to stay clear
+- want a call today
 ```
 
 **You should now see:** a full email to Tasha at Ridgeway Interiors, with a subject line. Blanks in [brackets] are normal. The notes don't say everything, so fill those in yourself.
 
 ---
 
-## Step 3: Ask for one change
+## Step 2: Ask for one change
 
 Reply in the same chat with one change, such as:
 
@@ -72,7 +91,7 @@ Be firmer on the Monday 12/14 date.
 
 ## Check it
 
-Put the notes and the email side by side. Make sure the email still has:
+Scroll up to Ray's notes in the box above and compare them with the email. Make sure the email still has:
 
 - The crew numbers: 12 two weeks ago, 6 yesterday, 14 promised
 - All three dates: Monday 12/14, Friday 12/18, Monday 12/21
@@ -85,9 +104,11 @@ Did the AI change a date, soften the deadline, drop the backcharge, or add a pro
 
 ## Office version
 
-Not in the field? Same task, different email. Use the same prompt, but change "our subcontractor" to "our vendor's office manager" and paste these notes instead.
+Not in the field? Same task, different email. Start a new chat, then copy and send this box.
 
 ```
+Turn these notes into an email to our vendor's office manager. Make it professional and firm. Keep every fact, date and deadline exactly as written. Do not add any promises. Include a subject line.
+
 notes for email to brightline electric, their office mgr
 - pay app 7 came in 12/4, cant process it
 - missing: signed lien waiver for pay app 6, and updated insurance cert (old one expired 11/30)
@@ -103,6 +124,8 @@ Check it the same way. The email should still have all three problems, all three
 ---
 
 ## Go further
+
+Send this in the same chat:
 
 ```
 Write three versions of this email: one for the sub's project manager (Tasha Brooks), one for the owner's representative (Karen Holt), and one for my boss (Dana Whitfield, our project manager). Same facts, different tone. Label each one.
@@ -126,7 +149,7 @@ Then it is yours, and your name is on it.
 
 ## If it doesn't work
 
-- **The AI won't open the file.** Open it yourself, copy the text, and paste it into the chat.
+- **The Copy button does nothing.** Press and hold inside the box, tap **Select All**, then **Copy**.
 - **The AI keeps changing a fact.** Say exactly what it changed, for example: "You changed the inspection date. It is Monday 12/21. Keep every date exactly as in the notes."
 
 > **Check your AI policy** before you do this with real work. An email to a subcontractor leaves the company. The AI drafts. A person reads it and sends it.

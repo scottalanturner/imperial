@@ -15,7 +15,7 @@ One pattern works on almost any task: an email, a report, a proposal section or 
 ## What you need
 
 - Your company AI account
-- This page, open, so you can copy the facts for your bad prompt
+- This page. Each bad prompt below comes with its facts in one copy box.
 
 ---
 
@@ -59,31 +59,39 @@ Check: list anything you were not sure about, and anything I should confirm.
 
 **Everyone.** Pick one bad prompt.
 
-1. Start a new chat. Send the bad prompt with its facts pasted underneath.
-2. Start another new chat. Rewrite the prompt using Goal, Reader, Process and Check. Send it with the same facts underneath.
+1. Start a new chat. Copy the box for your bad prompt, paste it, and send it as is.
+2. Start another new chat. Paste the same box again. Before you send, replace the first line with your own Goal, Reader, Process and Check. Keep the facts. Then send.
 3. Compare the two answers.
 
 ### A. Write an RFI about the slab.
 
 ```
+Write an RFI about the slab.
+
 Facts: RFI 047. At the gym entry, the slab edge height on the structural drawings and the architectural drawings do not match. The difference is about an inch and a half. We need the architect to tell us which one is right before we form the slab.
 ```
 
 ### B. Summarize these notes.
 
 ```
+Summarize these notes.
+
 Facts: 2nd floor east wing is behind, rooms 201 to 214. Drywall crew was 12 two weeks ago, 6 yesterday, and 14 were promised. Board must be hung by Friday 12/18. Above-ceiling inspection is Monday 12/21 and cannot move again. If the crew is not back up by Monday 12/14, we bring in a second crew.
 ```
 
 ### C. Make a post about the school.
 
 ```
+Make a post about the school.
+
 Facts: new Saltgrass Creek Elementary School, 78,400 square feet, 34 classrooms, built for 750 students. About 60% complete. The final roof beam for the gym goes up Friday, January 8. First day of school is August 17, 2027.
 ```
 
 ### D. Is this schedule OK?
 
 ```
+Is this schedule OK?
+
 Facts: drywall hung by Friday 12/18. City above-ceiling inspection Monday 12/21, already moved once. Ceiling grid starts Tuesday 12/22. No work 12/24 and 12/25. The drywall crew is at 6 people and needs to be 14.
 ```
 
@@ -137,6 +145,7 @@ The AI cannot read your mind. The answer is only as good as the ask.
 
 - **It asks ten questions at once.** Say: "One question at a time, please."
 - **It starts writing before you say go.** Say: "Stop. Summarize what you understand first, and wait."
+- **Editing the first line is hard on an iPad.** Type your Goal, Reader, Process and Check as a new message instead, then paste the box underneath it.
 
 ---
 

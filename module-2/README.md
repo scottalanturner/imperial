@@ -12,6 +12,6 @@ Most of these activities follow one problem through the morning: the rooftop uni
 | 4 | [Catch It Making Things Up](activity-04.md) |
 | Demo and check | [What's Being Built Out West](activity-05.md). Your instructor shows a research run. You check one claim. |
 
-Every activity opens with a **Starting fresh?** box. If you missed an activity or your project didn't work, use it to jump back in.
+Every activity opens with a **Starting fresh?** box. If you missed an activity or something didn't work, open a new chat and jump back in.
 
-All the files for these activities are in the [job packet](../job-packet/). This module adds two new ones: an [OAC meeting transcript](<../job-packet/05 OAC Meeting Transcript Dec 3.txt>) and a [text message from the mechanical sub](<../job-packet/06 Text from Hartline Mechanical.png>).
+Everything you need is on each activity page. Every gray box has a **Copy** button and already holds the job documents it needs, so there is nothing to download. Tap **Copy**, paste into your AI chat, and send. This module adds two new job documents: an OAC meeting transcript and a text thread from the mechanical sub.

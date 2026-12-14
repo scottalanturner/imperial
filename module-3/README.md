@@ -11,8 +11,8 @@ Make real work products, check them hard, and write a prompt for your own job.
 
 **If time allows in class:** [Make a Piece of Content](../homework/make-a-piece-of-content.md). If we don't get to it, it is homework.
 
-Every activity opens with a **Starting fresh?** box. If you missed an activity or your project didn't work, use it to jump back in.
+Every activity opens with a **Starting fresh?** box. If you missed an activity or something didn't work, open a new chat and jump back in.
 
-All the files for these activities are in the [job packet](../job-packet/). This module adds four new ones: a [three-week lookahead](<../job-packet/07 Three-Week Lookahead Dec 14.xlsx>), a [cost report](<../job-packet/08 Cost Report Nov 30.xlsx>), an [RFQ excerpt](<../job-packet/09 RFQ Excerpt 6th Grade Wing.pdf>), and a [draft announcement](<../job-packet/11 Draft Beam Signing Announcement.docx>) with mistakes planted in it.
+Everything you need is on each activity page. Every gray box has a **Copy** button and already holds the job documents it needs, so there is nothing to download. Tap **Copy**, paste into your AI chat, and send. This module adds four new job documents: a three-week lookahead, a cost report, an RFQ excerpt, and a draft announcement with mistakes planted in it.
 
 After class, keep going with the [homework](../homework/README.md).

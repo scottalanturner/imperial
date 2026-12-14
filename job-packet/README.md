@@ -21,8 +21,8 @@ Every activity in the class uses this one made-up job: a new elementary school, 
 | [10 Site Contact Sheet CLEAN](<10 Site Contact Sheet CLEAN.docx>) | The same sheet with the personal details and door codes taken out. This is the one you upload | Module 1, Activity 3 |
 | [11 Draft Beam Signing Announcement](<11 Draft Beam Signing Announcement.docx>) | An announcement written with AI. It reads well and has five mistakes planted in it | Module 3, Activity 3 |
 
-## How to download
+## You don't need to download these
 
-**Everything at once:** click **[job-packet.zip](../job-packet.zip?raw=true)**. Find it in your Downloads folder, right-click it and choose **Extract All** (on a Mac, double-click it). You get a folder called **Job Packet** with all twelve files.
+Every activity page already has the text of the documents it uses, in copy boxes. These original files are here only for anyone who wants them.
 
-**One file:** click a file name above, then click the download button (the arrow pointing down) at the top right of the file view.
+**One file on a laptop:** click a file name above, then click the download button (the arrow pointing down) at the top right of the file view.

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Homework: Teach It Who You Are</title><style>
+:root{--black:#1A1A1A;--white:#fff;--orange:#E87722;--rule:#D6D6D6;--box:#F4F4F4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--white);color:var(--black);font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Arial,sans-serif;font-size:19px;line-height:1.5;-webkit-text-size-adjust:100%}
+main{max-width:900px;margin:0 auto;padding:28px 20px 80px}
+.top{font-size:15px;margin:0 0 18px}.top a{font-weight:700}
+h1{font-size:36px;line-height:1.15;margin:0 0 14px}
+h2{font-size:26px;margin:40px 0 12px;padding-top:16px;border-top:3px solid var(--rule)}
+h3{font-size:21px;margin:28px 0 10px}
+a{color:var(--black)}
+hr{border:0;margin:0}
+blockquote{margin:16px 0;padding:6px 0 6px 18px;border-left:6px solid var(--orange)}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:17px;display:block;overflow-x:auto}
+th,td{border-bottom:2px solid var(--rule);padding:8px 10px 8px 0;text-align:left;vertical-align:top}
+code{background:var(--box);padding:1px 5px;border-radius:4px;font-size:.92em}
+.copywrap{margin:14px 0 22px;border:2px solid var(--black);border-radius:8px;background:var(--box)}
+.copybtn{display:block;width:100%;padding:14px 16px;font-size:20px;font-weight:800;background:var(--orange);color:var(--black);border:0;border-bottom:2px solid var(--black);border-radius:6px 6px 0 0;cursor:pointer;-webkit-appearance:none;text-align:center}
+.copybtn.done{background:var(--black);color:var(--white)}
+pre{margin:0;padding:14px 16px;white-space:pre-wrap;word-wrap:break-word;font-size:15px;line-height:1.45;max-height:360px;overflow:auto}
+pre code{background:none;padding:0;font-size:inherit}
+.copywrap.short pre{max-height:none}
+img{max-width:100%;height:auto;border:2px solid var(--rule);border-radius:8px}
+.imgbtn{display:inline-block;margin:8px 0 18px;padding:12px 18px;font-size:18px;font-weight:800;background:var(--orange);border:2px solid var(--black);border-radius:6px;cursor:pointer;-webkit-appearance:none;color:var(--black)}
+details{margin:14px 0;padding:10px 14px;border:2px solid var(--rule);border-radius:8px}
+summary{font-weight:700;cursor:pointer}
+.imgwrap img{max-width:360px;width:100%}
+</style></head>
+<body><main><p class="top"><a href="../index.html">← Class home</a></p>
+<h1 id="homework-teach-it-who-you-are">Homework: Teach It Who You Are</h1>
+<p><strong>About 6 minutes</strong></p>
+<p>Stop introducing yourself in every chat. Every AI tool has a place for standing instructions about you. It reads them before every chat, so you never have to repeat yourself.</p>
+<hr />
+<h2 id="what-you-need">What you need</h2>
+<ul>
+<li>Your company AI account</li>
+</ul>
+<hr />
+<h2 id="step-1-find-your-personal-instructions">Step 1: Find your personal instructions</h2>
+<p>Open <strong>Settings</strong> in your AI tool. Look for <strong>Personalization</strong>, <strong>Profile</strong> or <strong>Custom instructions</strong>. The name changes from tool to tool.</p>
+<blockquote>
+<p><strong>Daily users:</strong> you may already have something here. Read it. Is it still true? Is it still helping?</p>
+</blockquote>
+<hr />
+<h2 id="step-2-write-yours">Step 2: Write yours</h2>
+<p>Copy this, fill in the brackets, and save it in your settings. Three or four lines is plenty.</p>
+<pre><code>I work at a commercial general contractor as a [your job, for example project manager].
+Most of what I write is [for example daily reports, emails to subs, proposal sections].
+Give me short, plain answers. No fluff.
+When you are not sure about something, say so.
+</code></pre>
+<p>The last line matters most. It gives the AI permission to say it doesn't know, instead of guessing.</p>
+<hr />
+<h2 id="step-3-make-sure-it-saved">Step 3: Make sure it saved</h2>
+<p>Open a <strong>new chat</strong> and send this:</p>
+<pre><code>What do you know about me and how I like my answers?
+</code></pre>
+<p><strong>You should now see:</strong> your job and your preferences, said back to you.</p>
+<hr />
+<h2 id="go-further">Go further</h2>
+<ul>
+<li><strong>See the difference.</strong> In a new chat, run the prompt and notes from <a href="../module-1/activity-01.html">The Rough Draft Rescue</a> again. Compare it with the email you got in class. Look for less chat around the email, shorter sentences, and a note about anything it was unsure of.</li>
+<li>Write a second set of instructions for a different kind of work, such as proposals. Keep it in a project for that work.</li>
+<li><strong>Daily users:</strong> run one task with your instructions turned off, then on. Old instructions go stale as the tools improve. Keep only what still helps.</li>
+</ul>
+<hr />
+<h2 id="if-it-doesnt-work">If it doesn't work</h2>
+<ul>
+<li><strong>You can't find the setting.</strong> Search your tool's help pages for "custom instructions" or "personalization."</li>
+<li><strong>It doesn't know you.</strong> Make sure you saved, then start a new chat. Instructions are read when a chat starts.</li>
+</ul>
+<blockquote>
+<p><strong>Check your AI policy.</strong> Keep it to work details. Nothing personal about you or anyone else.</p>
+</blockquote>
+<hr />
+<p><a href="index.html">← Back to Homework</a></p>
+</main><script>
+function copyText(t){
+  if(navigator.clipboard&&window.isSecureContext){return navigator.clipboard.writeText(t)}
+  return new Promise(function(ok,bad){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.top='0';a.style.opacity='0';document.body.appendChild(a);a.focus();a.select();a.setSelectionRange(0,t.length);try{document.execCommand('copy')?ok():bad()}catch(e){bad(e)}document.body.removeChild(a)})
+}
+function flash(b,msg,orig){b.textContent=msg;b.classList.add('done');setTimeout(function(){b.textContent=orig;b.classList.remove('done')},2500)}
+document.querySelectorAll('pre').forEach(function(pre){
+  var w=document.createElement('div');w.className='copywrap';
+  var t=pre.innerText;if(t.split('\n').length<12)w.classList.add('short');
+  var b=document.createElement('button');b.type='button';b.className='copybtn';b.textContent='Copy';
+  pre.parentNode.insertBefore(w,pre);w.appendChild(b);w.appendChild(pre);
+  b.addEventListener('click',function(){copyText(pre.innerText).then(function(){flash(b,'Copied. Now paste it into your AI chat.','Copy')},function(){flash(b,'Press and hold the text, Select All, then Copy','Copy')})});
+});
+document.querySelectorAll('main img').forEach(function(img){
+  var p=img.parentNode;p.classList.add('imgwrap');
+  var b=document.createElement('button');b.type='button';b.className='imgbtn';b.textContent='Copy picture';
+  p.parentNode.insertBefore(b,p.nextSibling);
+  b.addEventListener('click',function(){
+    try{
+      var blob=fetch(img.src).then(function(r){return r.blob()}).then(function(x){return x.type==='image/png'?x:new Blob([x],{type:'image/png'})});
+      navigator.clipboard.write([new ClipboardItem({'image/png':blob})]).then(function(){flash(b,'Copied. Now paste it into your AI chat.','Copy picture')},function(){flash(b,'Press and hold the picture, then tap Copy','Copy picture')});
+    }catch(e){flash(b,'Press and hold the picture, then tap Copy','Copy picture')}
+  });
+});
+</script></body></html>

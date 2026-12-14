@@ -8,8 +8,8 @@ Talking is three to four times faster than typing. In this activity you turn on 
 
 ## What you need
 
-- Your laptop, with your company AI account open
-- A working microphone (the one built into your laptop is fine)
+- Your laptop or iPad, with your company AI account open
+- A working microphone (the one built in is fine)
 
 ---
 
@@ -21,7 +21,7 @@ Start a new chat and click in the message box first. Then pick the one that matc
 |---|---|
 | Windows | Press the **Windows key + H** |
 | Mac | Press the **Globe (fn) key twice**, or the **microphone key** on the top row |
-| Phone | Tap the **microphone** on the keyboard |
+| iPad or phone | Tap the **microphone** on the on-screen keyboard |
 | Your AI tool | Click the **microphone icon** in the message box |
 
 > **Tip:** in your AI tool, use the microphone that **types what you say**. Some tools also have a separate voice-conversation button that talks back to you. That one is not what we want here.

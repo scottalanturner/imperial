@@ -14,6 +14,8 @@ Research mode searches many sources, reads them, and writes a report with links.
 
 Your instructor turns on research mode (it may be called deep research in your tool) and sends this prompt. Look for the switch under the plus sign or the tools menu next to the message box.
 
+You don't need to copy this one. It's here so you can see what was sent.
+
 ```
 Goal: a one-page briefing on major development under way or announced in far west Fort Worth and the Aledo area, along I-20 and I-30 west of Loop 820.
 Reader: a commercial contractor deciding where to look for work over the next three years.

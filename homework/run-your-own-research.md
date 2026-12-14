@@ -17,7 +17,7 @@ Research mode searches many sources, reads them, and writes a report with links.
 
 ## Step 1: Start the research
 
-Start a new chat **outside** your School Job project. Turn on research mode. Look for it under the plus sign or the tools menu next to the message box.
+Start a new chat. Turn on research mode. Look for it under the plus sign or the tools menu next to the message box.
 
 Copy this prompt and send it.
 

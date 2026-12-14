@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Activity 2: Question the Cost Report</title><style>
+:root{--black:#1A1A1A;--white:#fff;--orange:#E87722;--rule:#D6D6D6;--box:#F4F4F4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--white);color:var(--black);font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Arial,sans-serif;font-size:19px;line-height:1.5;-webkit-text-size-adjust:100%}
+main{max-width:900px;margin:0 auto;padding:28px 20px 80px}
+.top{font-size:15px;margin:0 0 18px}.top a{font-weight:700}
+h1{font-size:36px;line-height:1.15;margin:0 0 14px}
+h2{font-size:26px;margin:40px 0 12px;padding-top:16px;border-top:3px solid var(--rule)}
+h3{font-size:21px;margin:28px 0 10px}
+a{color:var(--black)}
+hr{border:0;margin:0}
+blockquote{margin:16px 0;padding:6px 0 6px 18px;border-left:6px solid var(--orange)}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:17px;display:block;overflow-x:auto}
+th,td{border-bottom:2px solid var(--rule);padding:8px 10px 8px 0;text-align:left;vertical-align:top}
+code{background:var(--box);padding:1px 5px;border-radius:4px;font-size:.92em}
+.copywrap{margin:14px 0 22px;border:2px solid var(--black);border-radius:8px;background:var(--box)}
+.copybtn{display:block;width:100%;padding:14px 16px;font-size:20px;font-weight:800;background:var(--orange);color:var(--black);border:0;border-bottom:2px solid var(--black);border-radius:6px 6px 0 0;cursor:pointer;-webkit-appearance:none;text-align:center}
+.copybtn.done{background:var(--black);color:var(--white)}
+pre{margin:0;padding:14px 16px;white-space:pre-wrap;word-wrap:break-word;font-size:15px;line-height:1.45;max-height:360px;overflow:auto}
+pre code{background:none;padding:0;font-size:inherit}
+.copywrap.short pre{max-height:none}
+img{max-width:100%;height:auto;border:2px solid var(--rule);border-radius:8px}
+.imgbtn{display:inline-block;margin:8px 0 18px;padding:12px 18px;font-size:18px;font-weight:800;background:var(--orange);border:2px solid var(--black);border-radius:6px;cursor:pointer;-webkit-appearance:none;color:var(--black)}
+details{margin:14px 0;padding:10px 14px;border:2px solid var(--rule);border-radius:8px}
+summary{font-weight:700;cursor:pointer}
+.imgwrap img{max-width:360px;width:100%}
+</style></head>
+<body><main><p class="top"><a href="../index.html">← Class home</a></p>
+<h1 id="activity-2-question-the-cost-report">Activity 2: Question the Cost Report</h1>
+<p><strong>Module 3: Make It, Check It, Share It</strong></p>
+<p>The AI is good at reading a table and telling you what stands out. It is weak at long chains of math. Ask it about the money, then check its numbers yourself in Excel.</p>
+<blockquote>
+<p><strong>Starting fresh?</strong></p>
+<p>Everything you need is on this page. Open a new chat and copy the box in Step 1. You can do this activity without finishing any earlier one.</p>
+</blockquote>
+<hr />
+<h2 id="what-you-need">What you need</h2>
+<ul>
+<li>A new chat in your company AI account</li>
+<li>This page. The cost report is in the Step 1 box.</li>
+<li>For the Excel check in Step 2: a laptop with Excel, and the <a href="../job-packet/08%20Cost%20Report%20Nov%2030.xlsx">cost report spreadsheet</a>. On an iPad, skip to the answer under Step 2.</li>
+</ul>
+<hr />
+<h2 id="step-1-ask-about-the-money">Step 1: Ask about the money</h2>
+<p>Start a new chat. Copy this box, paste it, and send.</p>
+<pre><code>Which lines in this cost report are over budget, by how much each, and what is the total overrun? Show your math for each line.
+
+This is a made-up job document for AI training. The &quot;Row&quot; column is the row number in the spreadsheet.
+
+=== DOCUMENT: 08 Cost Report Nov 30 ===
+Monthly Cost Report: Saltgrass Creek Elementary School
+Fieldmark Construction. Period ending November 30, 2026. Direct cost of the work only. Fee, insurance, bonds and contingencies are tracked separately and are not shown.
+
+Row | Cost code | Description | Revised budget | Committed to date | Projected cost at completion | Variance (budget minus projected) | Notes
+6 | 01 | General conditions | 2,450,000 | 1,890,000 | 2,610,000 | -160,000 | Rain delays. 18 of 20 weather days used.
+7 | 02 | Sitework and utilities | 1,980,000 | 1,952,000 | 2,045,000 | -65,000 | East swale regraded twice.
+8 | 03 | Concrete | 2,860,000 | 2,838,500 | 2,838,500 | 21,500
+9 | 04 | Masonry | 1,740,000 | 1,702,000 | 1,740,000 | 0
+10 | 05 | Structural and miscellaneous steel | 2,310,000 | 2,296,000 | 2,296,000 | 14,000
+11 | 06 | Rough carpentry | 420,000 | 398,000 | 431,500 | -11,500
+12 | 07 | Roofing and waterproofing | 1,520,000 | 1,488,000 | 1,520,000 | 0
+13 | 08A | Doors, frames and hardware | 980,000 | 912,000 | 1,052,000 | -72,000 | Includes six card readers requested by the district. Change order pending.
+14 | 08B | Storefront, curtain wall and glazing | 1,640,000 | 1,611,000 | 1,698,000 | -58,000 | Curtain wall glass delivery delays.
+15 | 09A | Framing, drywall and ceilings | 2,290,000 | 2,264,000 | 2,290,000 | 0 | Second crew cost to be backcharged if used.
+16 | 09B | Flooring and paint | 1,310,000 | 1,180,000 | 1,296,000 | 14,000
+17 | 10 | Specialties and equipment | 1,050,000 | 1,005,000 | 1,050,000 | 0
+18 | 21-22 | Fire protection and plumbing | 1,690,000 | 1,655,000 | 1,702,000 | -12,000
+19 | 23 | HVAC | 4,380,000 | 4,310,000 | 4,394,000 | -14,000 | Rooftop unit options under review.
+20 | 26-28 | Electrical and low voltage | 3,160,000 | 3,065,000 | 3,236,000 | -76,000
+21 |  | Subtotal: mechanical, electrical and plumbing (codes 21 to 28) | 9,230,000 | 9,030,000 | 9,332,000 | -102,000
+22 |  | Total direct cost of the work | 29,780,000 | 28,566,500 | 30,199,000 | -419,000
+</code></pre>
+<p><strong>You should now see:</strong> a list of over-budget lines, the amount for each, and a total.</p>
+<hr />
+<h2 id="step-2-check-its-math-in-excel">Step 2: Check its math in Excel</h2>
+<p>On a laptop, click the <a href="../job-packet/08%20Cost%20Report%20Nov%2030.xlsx">cost report spreadsheet</a> and open it in Excel. If a yellow bar appears at the top, click <strong>Enable Editing</strong>.</p>
+<p><strong>On an iPad, or no Excel?</strong> Skip the formulas. Use the row numbers in the Step 1 box and the answer below to check what the AI told you.</p>
+<p>Click any empty cell, for example <strong>I6</strong>. Type each formula below, press <strong>Enter</strong>, and compare the result with what the AI told you. You can copy the formulas from this page.</p>
+<table>
+<thead>
+<tr>
+<th>What you are checking</th>
+<th>Type this</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>One line: is row 6 really over, and by how much?</td>
+<td><code>=E6-C6</code></td>
+</tr>
+<tr>
+<td>How many lines are over budget?</td>
+<td><code>=COUNTIF(F6:F20,"&lt;0")</code></td>
+</tr>
+<tr>
+<td>The total of the over-budget lines</td>
+<td><code>=-SUMIF(F6:F20,"&lt;0")</code></td>
+</tr>
+<tr>
+<td>The whole job, over and under together</td>
+<td><code>=-SUM(F6:F20)</code></td>
+</tr>
+</tbody>
+</table>
+<p>Column E is projected cost. Column C is budget. Column F is budget minus projected, so a line that is over budget shows as a negative number.</p>
+<blockquote>
+<p><strong>Tip:</strong> look at every row the AI added up. Is each one a real cost line?</p>
+</blockquote>
+<details>
+<summary>Answer</summary>
+<p>Eight lines are over budget. Together they are over by $468,500.</p>
+<p>Three lines are under budget by $49,500, so the whole job is over by $419,000. Both numbers are right. They answer different questions.</p>
+<p>Rows 21 and 22 are a subtotal and a total, not cost lines. That is why the formulas stop at row 20. If the AI added either one in, its total is too high.</p>
+</details>
+<hr />
+<h2 id="step-3-decide">Step 3: Decide</h2>
+<p><strong>Which number would you report to the president of the company, and why?</strong> $468,500 or $419,000?</p>
+<p>There is no single right answer. What matters is that a person picks, and says which number it is. Ask the AI to help you say it clearly:</p>
+<pre><code>Write two sentences for the company president on where this job stands on cost. Give both numbers and say plainly what each one means.
+</code></pre>
+<p><strong>Office version.</strong> Work in accounting or administration? Ask this too:</p>
+<pre><code>Which three lines should accounting look at first, and what would you ask the project manager about each one?
+</code></pre>
+<hr />
+<h2 id="go-further">Go further</h2>
+<pre><code>Make a chart of budget versus projected cost for each line. Leave out the subtotal and total rows. Then write two sentences on the overrun for the project manager.
+</code></pre>
+<p>If no chart appears, ask: "Give me the steps to make this chart in Excel."</p>
+<hr />
+<h2 id="the-point">The point</h2>
+<p>Long chains of math are a weak spot. Check the numbers that matter, and know which number you are reporting.</p>
+<hr />
+<h2 id="if-it-doesnt-work">If it doesn't work</h2>
+<ul>
+<li><strong>It gives a total but no math.</strong> Ask: "Show the math for every line, then the total."</li>
+<li><strong>Excel shows an error for a formula.</strong> Retype the quotation marks around <code>&lt;0</code> yourself. Some programs turn straight quotes into curly ones when you copy.</li>
+</ul>
+<blockquote>
+<p><strong>Check your AI policy</strong> before you load real cost or bid numbers.</p>
+</blockquote>
+<hr />
+<p><a href="activity-01.html">← Activity 1</a> · <a href="activity-03.html">Next: Activity 3, Check It, Then Fix It →</a></p>
+</main><script>
+function copyText(t){
+  if(navigator.clipboard&&window.isSecureContext){return navigator.clipboard.writeText(t)}
+  return new Promise(function(ok,bad){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.top='0';a.style.opacity='0';document.body.appendChild(a);a.focus();a.select();a.setSelectionRange(0,t.length);try{document.execCommand('copy')?ok():bad()}catch(e){bad(e)}document.body.removeChild(a)})
+}
+function flash(b,msg,orig){b.textContent=msg;b.classList.add('done');setTimeout(function(){b.textContent=orig;b.classList.remove('done')},2500)}
+document.querySelectorAll('pre').forEach(function(pre){
+  var w=document.createElement('div');w.className='copywrap';
+  var t=pre.innerText;if(t.split('\n').length<12)w.classList.add('short');
+  var b=document.createElement('button');b.type='button';b.className='copybtn';b.textContent='Copy';
+  pre.parentNode.insertBefore(w,pre);w.appendChild(b);w.appendChild(pre);
+  b.addEventListener('click',function(){copyText(pre.innerText).then(function(){flash(b,'Copied. Now paste it into your AI chat.','Copy')},function(){flash(b,'Press and hold the text, Select All, then Copy','Copy')})});
+});
+document.querySelectorAll('main img').forEach(function(img){
+  var p=img.parentNode;p.classList.add('imgwrap');
+  var b=document.createElement('button');b.type='button';b.className='imgbtn';b.textContent='Copy picture';
+  p.parentNode.insertBefore(b,p.nextSibling);
+  b.addEventListener('click',function(){
+    try{
+      var blob=fetch(img.src).then(function(r){return r.blob()}).then(function(x){return x.type==='image/png'?x:new Blob([x],{type:'image/png'})});
+      navigator.clipboard.write([new ClipboardItem({'image/png':blob})]).then(function(){flash(b,'Copied. Now paste it into your AI chat.','Copy picture')},function(){flash(b,'Press and hold the picture, then tap Copy','Copy picture')});
+    }catch(e){flash(b,'Press and hold the picture, then tap Copy','Copy picture')}
+  });
+});
+</script></body></html>

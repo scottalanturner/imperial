@@ -1,6 +1,6 @@
 # Homework: keep going after class
 
-Seven more activities to try on your own time. Each one takes 5 to 15 minutes and uses the same job packet and the same step-by-step format as the class.
+Seven more activities to try on your own time. Each one takes 5 to 15 minutes and uses the same made-up school job and the same step-by-step format as the class.
 
 They were moved out of class so nobody had to rush. A few may come up in class if time allows. Do them in any order.
 
@@ -14,6 +14,6 @@ They were moved out of class so nobody had to rush. A few may come up in class i
 | 6 | [Run Your Own Research](run-your-own-research.md) | Research mode, start to finish, and checking the links | About 15 minutes |
 | 7 | [Make a Piece of Content](make-a-piece-of-content.md) | A post, a short deck or a presentation opening, then check it | About 15 minutes |
 
-All the files are in the [job packet](../job-packet/). If you set up a **School Job** project in class, use it. If not, each page tells you which files to attach to a new chat.
+Everything you need is on each page. The job documents are in the copy boxes, so there is nothing to download.
 
 > **Check your AI policy** before you use any of this with real work.
