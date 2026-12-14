@@ -13,9 +13,11 @@ Everything from the class lives here, so you can come back to it after the class
 
 ## Start here: download the job packet
 
-1. Click **[job-packet.zip](job-packet.zip?raw=true)**. It downloads every file for the class in one go.
-2. Find it in your Downloads folder. Right-click it and choose **Extract All**. On a Mac, double-click it.
+1. On your laptop, go to **[tinyurl.com/imperial-ai](https://tinyurl.com/imperial-ai)**. The download starts on its own. (Or click **[job-packet.zip](job-packet.zip?raw=true)** right here.)
+2. Find **job-packet.zip** in your Downloads folder. Right-click it and choose **Extract All**. On a Mac, double-click it.
 3. You now have a folder called **Job Packet** with twelve numbered files.
+
+Download not working? The [download page](https://scottalanturner.github.io/imperial/) has a backup link and every file one at a time.
 
 ## How to use it
 
