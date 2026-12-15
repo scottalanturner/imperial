@@ -1,6 +1,6 @@
 # Activity 5: Teach It Who You Are
 
-**Module 1: Make It Yours** · About 6 minutes
+**Module 1: Make It Yours** · About 8 minutes
 
 > **The one thing:** Tell it who you are once, and every answer fits you better.
 
@@ -24,10 +24,10 @@ Give me tips for running a better weekly coordination meeting.
 
 ### Step 3: ✏️ Same chat. Copy this box and paste it. Change the two [brackets]. Then send
 
-Before you send, tap inside the message box and replace each [bracket] with your own words: your job, and what you write most.
+Before you send, tap inside the message box and replace each [bracket] with your own words: your job, and what you write most. Keep it to work details. Nothing personal.
 
 ```
-Remember this for the rest of our chat.
+For this chat only, use the following.
 I work at a commercial general contractor as a [your job, for example project manager].
 Most of what I write is [for example daily reports, emails to subs, proposal sections].
 Give me short, plain answers. No fluff.
@@ -45,7 +45,7 @@ The last line of the box matters most. It gives the AI permission to say it does
 Now answer my first question again.
 ```
 
-**You should see:** a shorter answer that fits your job.
+**You should see:** a shorter answer that mentions things from your job, like subs, schedules or the kind of writing you do.
 
 ### Step 5: Compare the two answers
 
@@ -55,8 +55,8 @@ No AI for this step. Scroll up. What changed between the first answer and the se
 
 Right now the AI only remembers this inside this one chat. Many AI apps have a place to save these lines so every new chat starts with them. Not every app or plan has one. If yours doesn't, skip this step.
 
-1. Open **Settings** in your AI app. Look for **Personalization**, **Custom instructions** or **Profile**. If you made a School Job project, you can also open the project and look for **Instructions**.
-2. Paste your four lines there (everything in the Step 3 box except the first and last lines).
+1. Open **Settings** in your AI app. Look for **Personalization**, **Custom instructions** or **Profile**. Some apps also let you add instructions to a project. If yours does, that works too.
+2. Scroll up to the message you sent in Step 3, the one with your own words in it. Copy the four middle lines: start at "I work at" and stop at "say so." Paste them there. Leave out the first line and the "Got it" line.
 3. Save.
 4. Open a new chat and send: `What do you know about me and how I like my answers?`
 

@@ -1,6 +1,6 @@
 # Activity 3: Show It, Don't Describe It
 
-**Module 2: Beyond the Chat Box** · About 6 minutes
+**Module 2: Beyond the Chat Box** · About 10 minutes
 
 > **The one thing:** A picture is faster than typing it out.
 
@@ -24,11 +24,14 @@ This is the screenshot. It is a made-up text thread for AI training.
 
 - **iPad:** press and hold the picture, then tap **Copy**. In your AI app, tap the message box, tap it again, and choose **Paste**.
 - **Laptop:** right-click the picture and choose **Copy image**. Click in the message box and press **Ctrl + V** (Command + V on a Mac).
-- **Won't paste?** Save the picture instead (iPad: press and hold, **Save to Photos**. Laptop: right-click, **Save image as**). Then attach it with the plus sign or paperclip next to the message box.
+- **Won't paste?** Save the picture instead (iPad: press and hold, then **Save to Photos**. On some iPads it says **Add to Photos**. Laptop: right-click, **Save image as**). Then tap the plus sign or paperclip next to the message box and choose the picture from Photos (laptop: from your Downloads folder).
+- **Your AI says it can't see pictures?** Use the typed-out version at the bottom of this page, under If it doesn't work. Then carry on with Step 4.
 
 **You should see:** a small copy of the picture sitting in the message box.
 
 ### Step 3: 📋 Copy this box, paste it in the same message under the picture, and send
+
+Your picture stays in the message box while you come back here to copy. Paste the text in the same message box, then send once.
 
 ```
 Here is a picture. Tell me what's going on, what matters most, and what I should do next. If you can't read part of it, say so instead of guessing.

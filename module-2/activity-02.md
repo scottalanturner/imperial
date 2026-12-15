@@ -1,6 +1,6 @@
 # Activity 2: Plan B
 
-**Module 2: Beyond the Chat Box** · About 8 minutes
+**Module 2: Beyond the Chat Box** · About 10 minutes
 
 > **The one thing:** The AI gives you options. You make the call.
 
@@ -176,7 +176,7 @@ No AI for this step. Which option would you take to the district? Be ready to sa
 No AI for this step. Scroll up to the spec in the Step 2 box and find section 1.5. It has two rules:
 
 - Crane picks over or near the occupied school are Saturdays only. Does any option pick on a weekday?
-- Units must be on site 7 days before the pick. Does any option break that?
+- Units must be on site at least 7 calendar days before the pick. Does any option break that?
 
 ### Step 5: 📋 Same chat. Copy, paste and send
 
@@ -193,7 +193,7 @@ The project summary has the units delivered January 18 and set by crane January 
 
 "Mid-February" is not a date, so nobody can name the new pick date yet. It depends on the day the units actually arrive:
 
-- On site by Saturday, February 13: the earliest Saturday pick that follows the 7-day rule is February 20.
+- On site February 7 to 13: the earliest Saturday pick that follows the 7-day rule is February 20.
 - On site February 14 to 20: the earliest is February 27.
 
 If your AI gave you one confident date, ask it what delivery date it assumed. The missing fact is a firm delivery date, in writing.
@@ -204,10 +204,10 @@ If your AI gave you one confident date, ask it what delivery date it assumed. Th
 
 ## Done early? Go further
 
-📋 Same chat. Copy, paste and send:
+✏️ Same chat. Copy this box and paste it. Change `[number]` to the option you picked in Step 3. Then send.
 
 ```
-What would have to be true for this option to work? List every assumption, and who could confirm each one.
+I picked option [number]. What would have to be true for this option to work? List every assumption, and who could confirm each one.
 ```
 
 ---

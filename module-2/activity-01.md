@@ -1,6 +1,6 @@
 # Activity 1: Meeting to Action
 
-**Module 2: Beyond the Chat Box** · About 9 minutes
+**Module 2: Beyond the Chat Box** · About 12 minutes
 
 > **The one thing:** The AI makes the list fast. You check the dates.
 
@@ -171,7 +171,7 @@ On the phone: Theo Ramirez (Halvorsen Pike Architects), Greg Ostrowski (Hartline
 
 ### Step 3: Check two action items yourself
 
-No AI for this step. Pick two action items from the AI's list. Find their lines in the transcript in the Step 2 box. Use **Find on Page** to jump to a line.
+No AI for this step. Pick two action items from the AI's list. Make one of them Greg's ship date. Find their lines in the transcript in the Step 2 box. Use **Find on Page** to jump to a line (iPad: tap the share button, then **Find on Page**. Laptop: press **Ctrl + F**).
 
 Did the AI give a due date the meeting never set? Listen for "soon" and "next week sometime." Those are not dates.
 
@@ -179,6 +179,8 @@ Did the AI give a due date the meeting never set? Listen for "soon" and "next we
 <summary>Answer</summary>
 
 Greg, from the mechanical sub, is asked for a firm ship date in writing. He says he'll get something "soon. Next week sometime." The right entry is "none given."
+
+A second one to watch: Marcus says the card reader pricing will take "probably two weeks." That is an estimate. "About two weeks" is fine. A firm date is not.
 
 </details>
 

@@ -1,6 +1,6 @@
 # Activity 6: Ramble to Report
 
-**Module 1: Make It Yours** · About 8 minutes
+**Module 1: Make It Yours** · About 10 minutes
 
 > **The one thing:** The AI writes the report fast. You make sure every number is real.
 
@@ -52,7 +52,7 @@ ok that's it, tomorrow, more rain maybe in the afternoon.
 
 No AI for this step. Go down the number list at the end of the report. Every number should trace back to the notes in the Step 2 box.
 
-Then add up the crew counts yourself, including Fieldmark's own three laborers. Compare your total with the sign-in sheet number in the notes.
+Then add up the crew counts yourself, including the superintendent's own three laborers (the notes say "plus our 3 guys"). Compare your total with the sign-in sheet number in the notes.
 
 <details>
 <summary>Answer</summary>
@@ -65,9 +65,9 @@ The bigger story for the owner's rep is the drywall crew: 6 on site, and 14 were
 
 ### Step 4: ✏️ Same chat. If a number is wrong or made up, tell it
 
-Type what is wrong and ask it to fix it. For example:
+If every number checks out, skip to Go further. If not, type what is wrong and ask it to fix it. For example:
 
-`The notes say 45 signed in, not 46. Fix that and tell me where each crew number came from.`
+`The crews add up to 46 on site, but only 45 signed the sheet because one person came late. Show both numbers and say why they differ.`
 
 ---
 
@@ -75,10 +75,11 @@ Type what is wrong and ask it to fix it. For example:
 
 Use this instead of Step 2 if your microphone already works.
 
-1. Open a new chat.
+1. Do Step 1 (a new chat) if you have not.
 2. ✏️ Copy this box and paste it. Do not send yet.
-3. Tap at the end, where it says `[talk here]`. Turn on your microphone and talk through a day on site. Say crew counts and a sign-in number, so you have numbers to check.
+3. Delete `[talk here]` and leave your cursor there. Turn on your microphone and talk through a day on site. Say crew counts and a sign-in number, so you have numbers to check.
 4. Send.
+5. Then do Steps 3 and 4 with the numbers you said. The Answer under Step 3 is only for the pasted notes.
 
 ```
 Goal: a daily report for Thursday, December 10 on the school job.
@@ -101,6 +102,12 @@ Turning on your microphone is [homework](../homework/talk-dont-type.md) if you h
 
 ```
 Turn this into a template I can reuse for tomorrow's report, with blanks in [brackets] for what changes.
+```
+
+**Your whole week.** ✏️ Open a new chat. Copy this box and paste it. Replace `[talk]` with your week in your own words, typed or spoken. Then send.
+
+```
+Here is my week, in my own words: [talk]. Turn it into an end-of-week wrap-up for my manager: five bullets on what got done, then my open questions.
 ```
 
 ---

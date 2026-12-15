@@ -1,6 +1,6 @@
 # Activity 5: Look It Up, Then Open the Link
 
-**Module 2: Beyond the Chat Box** · About 6 minutes
+**Module 2: Beyond the Chat Box** · About 10 minutes
 
 > **The one thing:** For anything recent, make it search. Then open the link.
 
@@ -28,7 +28,9 @@ Do not search the web for this one. Answer only from what you already know.
 What is being built right now at Walsh Ranch in west Fort Worth? Then tell me the most recent month and year you have information about.
 ```
 
-**You should see:** an answer that is vague or out of date, and a month and year. That date is roughly its cutoff. Everything after it is blank.
+**You should see:** an answer that is vague or out of date, and a month and year. It may sound sure. Don't trust it yet. That date is roughly its cutoff. It doesn't know about anything after that.
+
+If you see links, source names or a note like "Searched the web," it searched anyway. That is fine. See If it doesn't work at the bottom.
 
 ### Step 3: 📋 Same chat. Copy, paste and send
 
@@ -38,11 +40,11 @@ Now it searches. If your AI app has a **Search** or **Web** switch near the mess
 Now search the web. List five things being built or planned at Walsh Ranch in west Fort Worth. Put them in a table: what it is, who is behind it, where it stands, and a link with the date of the source. Mark any source older than a year.
 ```
 
-**You should see:** a table of five projects, each with a link and a date.
+**You should see:** a table of five projects. Links may show as small numbers or buttons you can tap. If a row looks made up, skip it. You check the real date in Step 4.
 
 ### Step 4: Open one link
 
-No AI for this step. Pick one row about a place you know. Tap its link and read the page.
+No AI for this step. Pick one row, ideally about a place you know. Tap its link and read the page.
 
 - Does the page say what the AI said?
 - How old is the page? Is it old news shown as current?
@@ -63,7 +65,9 @@ No AI for this step. Would you repeat that fact to your boss? Yes, because you s
 
 ## If it doesn't work
 
-- **It searched in Step 2 anyway.** That's fine. Type: `What is your training cutoff date?` and go on to Step 3.
+- **It searched in Step 2 anyway.** That's fine. Your app searches on its own. Ask a neighbor what their app said in Step 2, then go on to Step 3.
+- **It says it doesn't know.** That's a good answer. Go on to Step 3.
+- **It gives no month and year.** Type: `What is the most recent month and year you know about?`
 - **No links in Step 3.** Type: `Give me the link and the date for each one.`
 - **A link won't open, or opens the wrong page.** That fact is out. Pick another row.
 - **Your app can't search.** Look on with a neighbor for Steps 3 and 4.

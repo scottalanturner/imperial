@@ -20,12 +20,12 @@ Making a real PowerPoint file takes one of the more capable AI plans, so not eve
 You don't need to copy this one. It is here so you can see what was sent.
 
 ```
-Using the project summary and the December 3 meeting transcript in this project, build a five-slide PowerPoint for the school board's January update.
+Using the project summary, the December 3 meeting transcript and the rooftop unit spec in this project, build a five-slide PowerPoint for the school board's January update.
 
 One idea per slide:
 1. Where the job stands today
-2. What got done this month
-3. The rooftop unit delay and the options
+2. Progress so far, as of early December
+3. The rooftop unit risk: the January 18 delivery, the January 23 crane pick, and dry-in
 4. The beam signing on January 8
 5. What we need from the district
 
@@ -35,12 +35,13 @@ Use only facts from the project documents. Do not promise the August opening. In
 ## Watch for
 
 - Did it use a number that is not in the documents?
-- How many rooftop units does the deck say? The job documents don't agree with each other on that.
+- How many rooftop units does the deck say? The project summary says 5. The rooftop unit spec says 6. Did it notice, or did it just pick one?
+- Does it say 58% or 60% complete? The December 3 meeting says 58. The December 7 summary says about 60. Each is right for its own date.
 - Did a promise about August sneak in anyway?
 
 ## Try it yourself later
 
-Every AI app can do the text version: five slides written out in the chat, which you paste into PowerPoint yourself. That is Route B in the [Make a Piece of Content](../homework/make-a-piece-of-content.md) homework.
+Every AI app can do the text version: five slides written out in the chat, which you paste into PowerPoint yourself. That is close to Route B (it uses the project summary only) in the [Make a Piece of Content](../homework/make-a-piece-of-content.md) homework.
 
 > **Check your AI policy** before you load real job documents to make slides, and before a deck made with AI goes outside the company.
 

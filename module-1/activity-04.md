@@ -122,7 +122,7 @@ No AI for this step. Pick one requirement. Scroll up to the spec in the Step 2 b
 📋 Same chat. This box adds a second document and asks whether the two disagree. Copy, paste and send.
 
 ```
-Here is a second document for the same job. Do any two documents disagree with each other? List each conflict with both sources and the section or heading in each.
+Here is a second document for the same job. Do these two documents disagree with each other? List each conflict with both sources and the section or heading in each.
 
 === DOCUMENT: 01 Project Summary ===
 Project Summary: Saltgrass Creek Elementary School

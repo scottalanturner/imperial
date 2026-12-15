@@ -1,6 +1,6 @@
 # Activity 1: Choose One: RFI, RFQ Checklist, or Lookahead Check
 
-**Module 3: Make It, Check It, Share It** · About 10 minutes
+**Module 3: Make It, Check It, Share It** · About 12 minutes
 
 > **The one thing:** Check what the AI left out, not only what it wrote.
 
@@ -26,7 +26,7 @@ You can start here. You don't need anything from an earlier activity.
 
 ### Step 3: 📋 Copy the box for your route, paste it, and send
 
-The boxes are below, under **The route boxes**. Each one holds the prompt and the job documents it needs.
+Scroll down to [The route boxes](#the-route-boxes) and copy the box for your route. Each one holds the prompt and the job documents it needs. After you send it, scroll back up here for Step 4.
 
 **You should see:**
 - **Route A:** the steps an experienced project engineer would follow, then an RFI with one clear question and a date an answer is needed.
@@ -38,7 +38,7 @@ The boxes are below, under **The route boxes**. Each one holds the prompt and th
 **Routes A and B,** copy, paste and send:
 
 ```
-Go back through the source one section at a time. List anything that should be in my draft but isn't.
+Go back through the source one section at a time. List anything that should be in what you just wrote but isn't.
 ```
 
 **Route C,** copy, paste and send this one instead:
@@ -288,7 +288,13 @@ Dana: Will call at 10:15
 **Route C only.** ✏️ Same chat. Copy this box and paste it. Replace `[the gap]` with one gap the AI found. Then send.
 
 ```
-How does [the gap] affect the August opening?
+How does [the gap] affect the work that comes after it on this lookahead?
+```
+
+Then 📋 same chat:
+
+```
+Give me a milestone timeline that closes this gap.
 ```
 
 ---

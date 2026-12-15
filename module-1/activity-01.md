@@ -1,6 +1,6 @@
 # Activity 1: The Rough Draft Rescue
 
-**Module 1: Make It Yours** · About 7 minutes
+**Module 1: Make It Yours** · About 8 minutes
 
 > **The one thing:** You edit. You don't write.
 
@@ -69,7 +69,7 @@ Did the AI change a date, soften the deadline, drop the backcharge, or add a pro
 
 ## Not in the field? Office version
 
-Same steps, different email. Open a new chat and 📋 copy, paste and send this box instead of the one in Step 2.
+Same steps, different email. Open a new chat and 📋 copy, paste and send this box instead of the one in Step 2. In Step 3, try `Be firmer on the Wednesday 12/16 date.` In Step 5, use your own words about what changed.
 
 ```
 Turn these notes into an email to our vendor's office manager. Make it professional and firm. Keep every fact, date and deadline exactly as written. Do not add any promises. Include a subject line.
@@ -90,7 +90,7 @@ Check it the same way. The email should still have all three problems, all three
 
 ## Done early? Go further
 
-📋 Same chat. Copy, paste and send:
+📋 Same chat as Ray's email. Skip this one if you did the office version. Copy, paste and send:
 
 ```
 Write three versions of this email: one for the sub's project manager (Tasha Brooks), one for the owner's representative (Karen Holt), and one for my boss (Dana Whitfield, our project manager). Same facts, different tone. Label each one.

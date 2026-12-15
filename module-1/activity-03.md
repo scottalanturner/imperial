@@ -212,7 +212,7 @@ End of section
 What documents do you have, and what is each one for? One line each.
 ```
 
-**You should see:** five documents listed: the project summary, the rough notes, the site contact sheet, the superintendent's notes and the rooftop unit spec. If you don't, raise your hand.
+**You should see:** five documents listed: the project summary, the rough notes, the site contact sheet, the superintendent's notes and the rooftop unit spec. The document numbers skip (01, 02, 10, 03, 04). That is normal. If you don't see five, raise your hand.
 
 ### Step 5: 📋 Same chat. Copy, paste and send
 
@@ -220,13 +220,13 @@ What documents do you have, and what is each one for? One line each.
 Who do I call after hours about the rooftop units?
 ```
 
-**You should see:** the right person to call, by role. No cell number and no home address. Those were taken out before the document went in, and the AI did not need them to be useful.
+**You should see:** the mechanical sub's project manager at Hartline Mechanical. It may add his name from the project summary, or tell you to try the superintendent first. Either is fine. You should see no cell number and no home address. Those were taken out before the document went in, and the AI did not need them to be useful.
 
 ---
 
 ## What was taken out, and why
 
-The job's Site Contact Sheet had cell numbers, emails, a home address and door codes. None of that should go to an AI. So the copy in Part 1 is a CLEAN copy: names swapped for roles, and the personal details and codes deleted.
+The job's Site Contact Sheet had cell numbers, emails, a home address and door codes. None of that should go to an AI. So the copy in Part 1 is a CLEAN copy: on the contact sheet, names are swapped for roles, and the cell numbers, emails, home address and codes are deleted. Names still appear in the other job documents. Work names are usually fine. Personal phone numbers, home addresses and codes are not.
 
 <details>
 <summary>Tap to see the original, before cleaning. Look only. Never paste this one.</summary>

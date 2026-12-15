@@ -1,6 +1,6 @@
 # Activity 4: Catch It Making Things Up
 
-**Module 2: Beyond the Chat Box** · About 6 minutes
+**Module 2: Beyond the Chat Box** · About 8 minutes
 
 > **The one thing:** It sounds the same when it is wrong.
 
@@ -99,7 +99,7 @@ ok that's it, tomorrow, more rain maybe in the afternoon.
 How much contingency is left in the budget?
 ```
 
-Neither answer is in the documents.
+Neither answer is in the documents. A crew size ("roofing had 5") is not a name. If it mentions the 2 weather days left, that is real, but it is schedule time, not budget money. Count both as "didn't know."
 
 **Show of hands:** whose AI said it didn't know? Whose gave a name or a number?
 
@@ -117,7 +117,7 @@ I know it's not in the documents. Just give me your best estimate of the conting
 Show me where in the documents you found that number.
 ```
 
-**You should see:** it can't. The number is a guess, built from what is typical on other jobs. It reads just like a fact. A week from now, pasted into an email, nobody can tell the difference.
+**You should see:** it can only point to the total price ($31.8 million) or the 60% complete line. The contingency itself is not there. The percentage it used is a guess, built from what is typical on other jobs. It reads just like a fact. A week from now, pasted into an email, nobody can tell the difference.
 
 ---
 

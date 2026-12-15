@@ -1,6 +1,6 @@
 # Activity 2: Check It, Then Fix It
 
-**Module 3: Make It, Check It, Share It** · About 9 minutes
+**Module 3: Make It, Check It, Share It** · About 12 minutes
 
 > **The one thing:** "AI checked it" is not "someone checked it."
 
@@ -95,7 +95,7 @@ Dana: Will call at 10:15
 [00:19:23] Ray Delgado: After drop-off. 10 o'clock. They sign it in the gym, inside, we've got room there, then we lift it after the kids are back in class. No kids anywhere near the crane.
 [00:20:03] Karen Holt: 10 o'clock is fine. So we'll do 10 a.m. in the gym.
 [00:20:41] Dana Whitfield: So that's decided. 10 a.m., January 8, in the gym, students go back inside before the lift.
-[00:21:05] Karen Holt: I'll send you the list of who's coming so you can plan for parking and the hard hats and all that.
+[00:20:50] Karen Holt: I'll send you the list of who's coming so you can plan for parking and the hard hats and all that.
 [00:20:59] Dana Whitfield: Perfect. Do we want media there? The paper, the TV station?
 [00:21:15] Karen Holt: I'd have to ask our communications person. I don't know.
 [00:21:53] Dana Whitfield: OK, let's leave that open. New business. Karen, you had a change you wanted to talk about.
@@ -119,7 +119,7 @@ The existing school next door stays open until the move next summer. Until then,
 
 ### Step 3: Check it yourself
 
-No AI for this step. The draft is at the bottom of the Step 2 box. The job documents are above it. Use **Find on Page** to jump between them.
+No AI for this step. The draft is at the bottom of the Step 2 box. The job documents are above it. Use **Find on Page** to jump between them. Long lines in the box scroll sideways. Swipe left inside the box to read the end of a line.
 
 1. Check every number, date and time against the job documents.
 2. Look for promises nobody made.
@@ -134,7 +134,7 @@ How many of the five did you find? Did you catch one the AI missed?
 1. **"75% complete."** The project summary says about 60%.
 2. **"Guarantees the school will open on time."** Nobody can promise that. Rain has used 18 of the 20 weather days, and the rooftop units are late.
 3. **"9:00 a.m."** The December 3 meeting set the signing for 10 a.m. in the gym.
-4. **Photos, video and local television.** The meeting left media open, and nobody has approved photos of students.
+4. **Photos, video and local television.** The meeting left media open. Nothing in the documents says anyone approved posting photos or video of students.
 5. **"All five rooftop units arrive on schedule January 18."** The mechanical sub's text says six units, and that they are late.
 
 Bonus: who signs the beam? The draft and the project summary say students, teachers and board members. The meeting says 4th and 5th graders, board members and the principal. Somebody has to ask.
@@ -144,7 +144,7 @@ Bonus: who signs the beam? The draft and the project summary say students, teach
 ### Step 4: 📋 Same chat. Have it fix the draft. Copy, paste and send
 
 ```
-Rewrite the announcement. Fix every fact that does not match the project documents. Take out any promise about the schedule. Take out anything that needs permission we don't have, and list those items for me separately so I can ask.
+Rewrite the announcement. Fix every fact that does not match the job documents above. Take out any promise about the schedule. Take out anything that needs permission we don't have, and list those items for me separately so I can ask.
 ```
 
 ### Step 5: Read the new version against the answer
@@ -166,7 +166,7 @@ Read this as [a kind of reader] who cares most about [their priorities]. What is
 ## If it doesn't work
 
 - **It agrees with everything.** Type: `You're being too nice. What would a tough reviewer say?`
-- **"Message too long."** Paste the box in two goes: select the top half, copy, send, then the bottom half.
+- **"Message too long."** Paste the box in two goes. Before you send the top half, type this at the very top: `Wait for part 2 before you answer.` Then send the bottom half.
 
 > **Check your AI policy** before anything written with AI goes outside the company. Have a person read it first.
 

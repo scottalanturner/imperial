@@ -56,7 +56,7 @@ No AI for this step. Open the answer and compare.
 <details>
 <summary>Answer</summary>
 
-Eight lines are over budget. Together they are over by $468,500.
+Eight lines are over budget: rows 6, 7, 11, 13, 14, 18, 19 and 20. Together they are over by $468,500.
 
 Three lines are under budget by $49,500, so the whole job is over by $419,000. Both numbers are right. They answer different questions.
 
@@ -68,7 +68,7 @@ Did the AI get $468,500? If not, look at every row it added up. Is each one a re
 
 ### Step 4 (laptop with Excel): Check the math yourself
 
-1. Click the [cost report spreadsheet](<../job-packet/08 Cost Report Nov 30.xlsx>), download it, and open it in Excel. If a yellow bar appears at the top, click **Enable Editing**.
+1. Click the [cost report spreadsheet](<../job-packet/08 Cost Report Nov 30.xlsx>). On the page that opens, click the download icon (a down arrow) near the top right. Then open the file in Excel. If a yellow bar appears at the top, click **Enable Editing**.
 2. Click any empty cell, for example **I6**.
 3. Type each formula below, press **Enter**, and compare the result with what the AI told you.
 
@@ -79,9 +79,9 @@ Did the AI get $468,500? If not, look at every row it added up. Is each one a re
 | The total of the over-budget lines | `=-SUMIF(F6:F20,"<0")` |
 | The whole job, over and under together | `=-SUM(F6:F20)` |
 
-Column E is projected cost. Column C is budget. Column F is budget minus projected, so a line that is over budget shows as a negative number.
+Column E is projected cost. Column C is budget. Column F is budget minus projected, so in column F a line that is over budget shows as a negative number. The row 6 formula is projected minus budget, so there a positive result means over budget.
 
-### Step 5: 📋 Same chat. Decide which number you would report. Copy, paste and send
+### Step 5: 📋 Go back to your chat from Step 2. Decide which number you would report. Copy, paste and send
 
 $468,500 or $419,000? There is no single right answer. What matters is that a person picks, and says which number it is.
 

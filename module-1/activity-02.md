@@ -34,7 +34,7 @@ You will send the same facts twice: once with a bad ask and once with the patter
 
 ### Step 3: 📋 Copy the **Bad** box for your letter, paste it, and send
 
-The boxes are below, under your letter. Read the answer you get.
+The boxes are further down this page, under your letter. Read the answer you get. Then come back up here for Step 4.
 
 ### Step 4: Open another new chat
 
@@ -43,6 +43,8 @@ A new chat, so the AI does not remember the first try.
 ### Step 5: 📋 Copy the **Better** box for the same letter, paste it, and send
 
 Same facts. This time the ask has a Goal, a Reader, a Process and a Check.
+
+**You should see:** a short note on how an experienced person would do it, then the draft, then a list of things for you to check.
 
 ### Step 6: Compare the two answers
 
@@ -130,19 +132,19 @@ Facts: drywall hung by Friday 12/18. City above-ceiling inspection Monday 12/21,
 ```
 Goal: find the problems in this schedule before the city inspection.
 Reader: the superintendent, who has to decide today what to fix.
-Process: think the way an experienced superintendent reviews a three-week plan. Look for steps that depend on each other and for days with no slack.
+Process: think the way an experienced superintendent reviews a short-term schedule. Look for steps that depend on each other and for days with no slack.
 Check: list what you assumed, and what you would need to know to be sure.
 
 Facts: drywall hung by Friday 12/18. City above-ceiling inspection Monday 12/21, already moved once. Ceiling grid starts Tuesday 12/22. No work 12/24 and 12/25. The drywall crew is at 6 people and needs to be 14.
 ```
 
-> **About D.** "Is this OK?" invites a yes. AI tends to agree with you. Ask it to find problems instead.
+> **About D.** "Is this OK?" invites a yes. Here the problems are easy to see, so it may still find some. On a subtler schedule, AI tends to agree with you. Ask it to find problems instead.
 
 ---
 
 ## Done early? Go further
 
-**Write one yourself.** ✏️ Open a new chat. Pick a different letter. Type your own four lines first: Goal, Reader, Process, Check. Then copy the facts from that letter's Bad box, paste them under your lines, and send.
+**Write one yourself.** ✏️ Open a new chat. Pick a different letter. Type your own four lines first: Goal, Reader, Process, Check. Then copy that letter's Bad box, paste it under your lines, delete its first line (the bad ask), and send.
 
 **Don't know where to start? Make the AI interview you.** ✏️ Open a new chat. Copy this box and paste it. Before you send, replace `[task]` with a real task from your week.
 

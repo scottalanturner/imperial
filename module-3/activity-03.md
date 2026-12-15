@@ -1,6 +1,6 @@
 # Activity 3: Your Job, Your Prompt
 
-**Module 3: Make It, Check It, Share It** · About 7 minutes
+**Module 3: Make It, Check It, Share It** · About 10 minutes
 
 > **The one thing:** You leave with one prompt for your own real work.
 
@@ -18,7 +18,7 @@ No AI for this step. One thing you do most weeks: a report, an email you dread, 
 
 ### Step 2: Open a new chat
 
-### Step 3: ✏️ Copy this box and paste it. Replace every [bracket] with your own words. Then send
+### Step 3: ✏️ Copy the first box below and paste it. Replace every [bracket] with your own words. Then send
 
 Describe the task. Don't paste in any real company information today.
 
@@ -30,7 +30,16 @@ Check: [what to flag for me to verify before it leaves my hands]
 Ask me any questions you need answered before you start.
 ```
 
-> **On an iPad,** changing brackets inside the message box can be fiddly. It is fine to type your own four lines instead, each starting with Goal, Reader, Process or Check.
+**Example of a filled-in one:**
+
+- Goal: a weekly update email to the owner on the school job.
+- Reader: the owner's rep, who decides if anything needs their attention.
+- Process: first tell me how an experienced project manager would approach this. Then follow those steps.
+- Check: any date or dollar figure.
+
+`[role]` is a job title, like project manager or estimator.
+
+> **On an iPad,** changing brackets inside the message box can be fiddly. It is fine to type your own lines instead. Start three lines with Goal, Reader and Check, in your own words. For Process, type: `first tell me how an experienced [your job title] would approach this. Then follow those steps.` End with: `Ask me any questions you need answered before you start.`
 
 **Stuck on what to write?** Use this box instead. Replace `[task]` with your task and send. The AI will ask you questions.
 
@@ -38,21 +47,21 @@ Ask me any questions you need answered before you start.
 I need to [task]. Before you start, ask me one question at a time until you have enough information to do an excellent job. Then summarize what you understand and wait for my approval.
 ```
 
-### Step 4: ✏️ Same chat. Answer its questions
+### Step 4: ✏️ Same chat. Answer its questions, if it asks any
 
-Type short answers. Use made-up details for now. Look at what comes back. Is it close to something you could use?
+Type short answers. Use made-up details for now. If it gives you a summary and waits, type: `Yes, go ahead.` If it went straight to a draft, skip the questions and read the draft. Is it close to something you could use?
 
 ### Step 5: 📋 Same chat. Make it reusable. Copy, paste and send
 
 ```
-Turn the prompt I just used into a version I can reuse every time I do this task. Put [brackets] where the details change. Then list what I need to have ready before I use it.
+Turn this task, including what I told you in my answers, into one prompt I can reuse every time I do it. Put [brackets] where the details change. Then list what I need to have ready before I use it.
 ```
 
 **You should see:** your prompt rewritten with [brackets] where the details change, and a list of what to have ready.
 
 ### Step 6: Save it
 
-No AI for this step. Copy the reusable prompt from the AI's answer. Paste it somewhere you will find it tomorrow: a note, a document, or an email to yourself.
+No AI for this step. Copy the AI's answer. The copy icon under the answer works, or press and hold to select it. Paste it somewhere you will find it tomorrow: a note, a document, or an email to yourself.
 
 ---
 
