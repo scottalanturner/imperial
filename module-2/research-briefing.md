@@ -1,8 +1,8 @@
 # Research briefing: what's being built out west
 
-**Module 2: Beyond the Chat Box** · Used in [Demo and check: What's Being Built Out West](activity-05.md)
+An example of a finished research run · Used in the [Run Your Own Research](../homework/run-your-own-research.md) homework
 
-This briefing was run on **December 13, 2026** with an AI research tool, using the prompt on the activity page. Nobody has checked it. That is your job: pick one fact, open its link, and see whether the page really says it.
+This briefing was run on **December 13, 2026** with an AI research tool, using the prompt on the homework page. Nobody has checked it. That is your job: pick one fact, open its link, and see whether the page really says it.
 
 Anything marked **(older than a year)** comes from a source dated before December 13, 2025. It may no longer be true.
 

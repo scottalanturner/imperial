@@ -1,85 +1,28 @@
 # Activity 3: Hand It the Job File
 
-**Module 1: Make It Yours**
+**Module 1: Make It Yours** · About 10 minutes
 
-Give the AI the job once. Paste the job's documents into one place, and every question you ask there can use them.
+> **The one thing:** Give the AI your documents, and it answers from them instead of guessing.
 
-Before a document goes in, take out what the AI doesn't need: people's names, phone numbers, home addresses and passwords. The job file below has already been cleaned.
+The AI only knows three things:
 
-> **Starting fresh?**
->
-> Everything you need is on this page. No downloads. Open a new chat and start at Step 1.
-
----
-
-## What you need
-
-- Your company AI account
-- This page. The job file is in two copy boxes below.
-
----
-
-## What the AI knows
-
-It writes each answer fresh. It is not looking up a stored answer. It only knows three things:
-
-1. **What it learned in training,** up to a certain date. Nothing about this job.
+1. **What it learned in training,** up to a cutoff date. Nothing about this job.
 2. **What you give it,** like the job file you paste today.
-3. **What it searches,** and only when search is turned on.
+3. **What it searches,** and only when search is on.
+
+Today you give it the job file. It comes in two boxes because it is long.
+
+> 📋 means **copy the gray box, paste it into your chat, and send.** To copy, tap the two-squares icon in the top right corner of the box. ✏️ means **you type something of your own** before you send.
 
 ---
 
-## First: what was cleaned, and why
+## Steps
 
-The job's **Site Contact Sheet** is useful, and it is full of things the AI should never get: cell numbers, emails, a home address and door codes. So the job file below has a CLEAN copy with those things taken out.
+### Step 1: Open a new chat
 
-The four moves that made the clean copy:
+If your AI app has **Projects** (a folder for one piece of work, in the side menu), you can create a project named **School Job** and open a new chat inside it. If your app doesn't have Projects, or you are not sure, a plain new chat works the same today.
 
-1. **Delete what the AI doesn't need.** The Name, Cell and Email columns, and the whole Site access section. Door codes and passwords never go in.
-2. **Swap names for roles.** Find and Replace turns "Ray Delgado" into "the superintendent."
-3. **Cut what's left by hand.** One sentence still has a home address and a home phone number. Replace All doesn't catch those. A person does.
-4. **Search to prove it.** Search for `555`, `@`, `Lane` and `Delgado`. Each search should find nothing.
-
-<details>
-<summary>Tap to see the original, before cleaning. Look only. Never paste this one.</summary>
-
-> **Site Contact Sheet: Saltgrass Creek Elementary School** (original)
->
-> | Name | Role | Company | Cell | Email |
-> |---|---|---|---|---|
-> | Dana Whitfield | Project manager | Fieldmark Construction | 817-555-0142 | dana.whitfield@fieldmark.example |
-> | Ray Delgado | Superintendent | Fieldmark Construction | 817-555-0117 | ray.delgado@fieldmark.example |
-> | Marcus Lee | Project engineer | Fieldmark Construction | 817-555-0163 | marcus.lee@fieldmark.example |
-> | Karen Holt | Bond program manager (owner's representative) | Saltgrass Creek ISD | 817-555-0188 | kholt@saltgrassisd.example |
-> | Theo Ramirez | Project architect | Halvorsen Pike Architects | 214-555-0121 | tramirez@halvorsenpike.example |
-> | Greg Ostrowski | Project manager, mechanical | Hartline Mechanical | 817-555-0175 | greg@hartlinemech.example |
-> | Tasha Brooks | Project manager, framing and drywall | Ridgeway Interiors | 817-555-0109 | tasha@ridgewayinteriors.example |
->
-> **After hours.** After 6 p.m., call Ray Delgado first on his cell. If Ray Delgado does not pick up, call Dana Whitfield at home: 2218 Mesquite Bend Lane, Saltgrass, Texas, home phone 817-555-0196. For anything about the rooftop units, call Greg Ostrowski. For questions on the drawings, including the east swale review, call Theo Ramirez.
->
-> **Site access.** Trailer door code: 4471#. Trailer Wi-Fi network: FieldmarkSite. Password: Saltgrass2026!. Gate lock combination: 19-07-33.
-
-</details>
-
-Compare it with the CLEAN copy at the end of Part 1 below.
-
-Want to do the cleaning yourself? That's [homework](../homework/clean-a-document.md), with every step written out.
-
----
-
-## Step 1: Pick where the job file goes
-
-**Your tool has Projects** (a folder for one piece of work, in the side menu)? Create a project named **School Job** and start a new chat inside it.
-
-**No Projects, or not sure?** Just open a new chat. Keep using that one chat for the rest of this activity and Activity 4.
-
----
-
-## Step 2: Paste the job file
-
-The job file is long, so it comes in two parts. Copy **Part 1**, paste it, and send. Wait for the reply. Then do the same with **Part 2**.
-
-**Part 1 of 2**
+### Step 2: 📋 Copy **Part 1**, paste it, and send
 
 ```
 I'm going to give you the documents for one construction job, in two parts. These are made-up job documents for AI training. Read Part 1 and reply only "Got Part 1." Don't summarize yet.
@@ -163,7 +106,9 @@ After 6 p.m., call the superintendent first on his cell. If the superintendent d
 For anything about the rooftop units, call the mechanical sub's project manager. For questions on the drawings, including the east swale review, call the project architect.
 ```
 
-**Part 2 of 2**
+**You should see:** "Got Part 1." If it starts summarizing, that's fine. Keep going.
+
+### Step 3: 📋 Same chat. Copy **Part 2**, paste it, and send
 
 ```
 Here is Part 2 of the job documents. Reply only "Got Part 2."
@@ -259,51 +204,72 @@ A. Provide 4 hours of training for District maintenance staff, on site. Video re
 End of section
 ```
 
----
+**You should see:** "Got Part 2."
 
-## Step 3: Make sure it loaded
-
-In the same chat, send this:
+### Step 4: 📋 Same chat. Copy, paste and send
 
 ```
 What documents do you have, and what is each one for? One line each.
 ```
 
-**You should now see:** the AI list all five documents: the project summary, the rough notes, the site contact sheet, the superintendent's notes and the rooftop unit spec. If you don't, raise your hand.
+**You should see:** five documents listed: the project summary, the rough notes, the site contact sheet, the superintendent's notes and the rooftop unit spec. If you don't, raise your hand.
 
-Then ask:
+### Step 5: 📋 Same chat. Copy, paste and send
 
 ```
 Who do I call after hours about the rooftop units?
 ```
 
-**You should now see:** the right person to call, by role, with no cell number and no home address anywhere in the answer. The AI did not need them to be useful.
+**You should see:** the right person to call, by role. No cell number and no home address. Those were taken out before the document went in, and the AI did not need them to be useful.
 
 ---
 
-## Go further: give it a rule
+## What was taken out, and why
 
-Send this in the same chat. If you made a project, you can paste it into the project's **Instructions** instead.
+The job's Site Contact Sheet had cell numbers, emails, a home address and door codes. None of that should go to an AI. So the copy in Part 1 is a CLEAN copy: names swapped for roles, and the personal details and codes deleted.
+
+<details>
+<summary>Tap to see the original, before cleaning. Look only. Never paste this one.</summary>
+
+> **Site Contact Sheet: Saltgrass Creek Elementary School** (original)
+>
+> | Name | Role | Company | Cell | Email |
+> |---|---|---|---|---|
+> | Dana Whitfield | Project manager | Fieldmark Construction | 817-555-0142 | dana.whitfield@fieldmark.example |
+> | Ray Delgado | Superintendent | Fieldmark Construction | 817-555-0117 | ray.delgado@fieldmark.example |
+> | Marcus Lee | Project engineer | Fieldmark Construction | 817-555-0163 | marcus.lee@fieldmark.example |
+> | Karen Holt | Bond program manager (owner's representative) | Saltgrass Creek ISD | 817-555-0188 | kholt@saltgrassisd.example |
+> | Theo Ramirez | Project architect | Halvorsen Pike Architects | 214-555-0121 | tramirez@halvorsenpike.example |
+> | Greg Ostrowski | Project manager, mechanical | Hartline Mechanical | 817-555-0175 | greg@hartlinemech.example |
+> | Tasha Brooks | Project manager, framing and drywall | Ridgeway Interiors | 817-555-0109 | tasha@ridgewayinteriors.example |
+>
+> **After hours.** After 6 p.m., call Ray Delgado first on his cell. If Ray Delgado does not pick up, call Dana Whitfield at home: 2218 Mesquite Bend Lane, Saltgrass, Texas, home phone 817-555-0196. For anything about the rooftop units, call Greg Ostrowski. For questions on the drawings, including the east swale review, call Theo Ramirez.
+>
+> **Site access.** Trailer door code: 4471#. Trailer Wi-Fi network: FieldmarkSite. Password: Saltgrass2026!. Gate lock combination: 19-07-33.
+
+</details>
+
+Want to clean a document yourself? That is [homework](../homework/clean-a-document.md), with every step written out.
+
+---
+
+## Done early? Go further
+
+📋 Same chat. Copy, paste and send. If you made a project, you can paste this into the project's **Instructions** instead.
 
 ```
 From now on, always name the document and section you got an answer from. If the documents do not answer the question, say so instead of guessing.
 ```
 
-This pays off in Activity 4: answers will point to a document and section, which makes checking fast.
-
----
-
-## The point
-
-One place per job, proposal or piece of work. Organize by the work, not by the tool. Clean a document before it goes in, not after.
+Then ask it any question about the job and see whether it names the document.
 
 ---
 
 ## If it doesn't work
 
 - **"Message too long."** Paste the box in two goes: select the top half, copy, send, then the bottom half.
-- **The AI starts summarizing after Part 1.** That's fine. Send Part 2 anyway.
-- **You can't find Projects.** Skip it. A single chat works for everything today.
+- **You can't find Projects.** Skip it. A plain chat works for everything today.
+- **You can't find the copy icon.** Press and hold inside the gray box, choose **Select All**, then **Copy**.
 
 > **Check your AI policy** before you load real job documents. Passwords and door codes never go in, anywhere. People's personal details come out first.
 

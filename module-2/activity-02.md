@@ -1,25 +1,24 @@
 # Activity 2: Plan B
 
-**Module 2: Beyond the Chat Box**
+**Module 2: Beyond the Chat Box** · About 8 minutes
 
-The rooftop units may slip to mid-February. That kills the crane pick on January 23 and threatens dry-in. Use the AI to lay out your options, then you make the call.
+> **The one thing:** The AI gives you options. You make the call.
 
-> **Starting fresh?**
->
-> Everything you need is on this page. Open a new chat and copy the box in Step 1. You can do this activity without finishing any earlier one.
+The rooftop units may slip to mid-February. That kills the crane pick on January 23 and threatens dry-in. The project manager has to pick a plan before calling the school district.
 
----
-
-## What you need
-
-- A new chat in your company AI account
-- This page. The project summary, the superintendent's notes and the rooftop unit spec are all in the Step 1 box.
+> 📋 means **copy the gray box, paste it into your chat, and send.** To copy, tap the two-squares icon in the top right corner of the box. ✏️ means **you type something of your own** before you send.
 
 ---
 
-## Step 1: Ask for options with the full pattern
+## Steps
 
-Start a new chat. Copy this box, paste it, and send.
+### Step 1: Open a new chat
+
+You can start here. You don't need anything from an earlier activity.
+
+### Step 2: 📋 Copy this box, paste it, and send
+
+The prompt is at the top. The project summary, the superintendent's notes and the rooftop unit spec are underneath.
 
 ```
 Goal: protect building dry-in and the August opening now that the rooftop units may slip to mid-February.
@@ -166,26 +165,26 @@ A. Provide 4 hours of training for District maintenance staff, on site. Video re
 End of section
 ```
 
-**You should now see:** five options, with any rule problems flagged.
+**You should see:** five options, with any rule problems flagged.
 
-Pick the one you would take to the district. Be ready to say why.
+### Step 3: Pick one
 
----
+No AI for this step. Which option would you take to the district? Be ready to say why.
 
-## Check it
+### Step 4: Check the options against the spec yourself
 
-Scroll up to the spec in the Step 1 box and find section 1.5. It has two rules about delivery and crane picks.
+No AI for this step. Scroll up to the spec in the Step 2 box and find section 1.5. It has two rules:
 
-- Does any option put a crane pick on a weekday, over or near the occupied school?
-- Does any option deliver the units fewer than 7 days before the pick?
+- Crane picks over or near the occupied school are Saturdays only. Does any option pick on a weekday?
+- Units must be on site 7 days before the pick. Does any option break that?
 
-> **Tip:** check the dates in the project summary against the 7-day rule. Even the original plan has a problem.
-
-Then ask the question that matters most:
+### Step 5: 📋 Same chat. Copy, paste and send
 
 ```
 What information are you missing that you would need before you could name a new crane pick date?
 ```
+
+**You should see:** a list of what it does not know. The big one is a firm delivery date.
 
 <details>
 <summary>Answer</summary>
@@ -203,15 +202,9 @@ If your AI gave you one confident date, ask it what delivery date it assumed. Th
 
 ---
 
-## Go further
+## Done early? Go further
 
-**Score them in a table.**
-
-```
-Put the five options in a table with these columns: days saved, added cost (low, medium or high), risk, and who has to approve it. Say which numbers are guesses.
-```
-
-**Test your pick.** Take the option you picked and ask:
+📋 Same chat. Copy, paste and send:
 
 ```
 What would have to be true for this option to work? List every assumption, and who could confirm each one.
@@ -219,16 +212,10 @@ What would have to be true for this option to work? List every assumption, and w
 
 ---
 
-## The point
-
-The AI gives you options. You make the call. Before you accept an exact answer, ask what it had to assume.
-
----
-
 ## If it doesn't work
 
-- **The options are vague.** Ask: "Give each option a first step I could take today, and who I would call."
-- **It ignores the spec.** Ask: "Read section 1.5 of the rooftop unit spec again. Which options break it?"
+- **The options are vague.** Type: `Give each option a first step I could take today, and who I would call.`
+- **It ignores the spec.** Type: `Read section 1.5 of the rooftop unit spec again. Which options break it?`
 
 ---
 

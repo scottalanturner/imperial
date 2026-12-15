@@ -1,46 +1,44 @@
 # Activity 3: Show It, Don't Describe It
 
-**Module 2: Beyond the Chat Box**
+**Module 2: Beyond the Chat Box** · About 6 minutes
 
-The AI can read a picture: a screenshot, a photo, a page of handwriting. A picture beats a paragraph, and the AI can still misread one.
+> **The one thing:** A picture is faster than typing it out.
 
-> **Starting fresh?**
->
-> Everything you need is on this page. Open a new chat and start at Step 1. You can do this activity without finishing any earlier one.
+Monday morning, the mechanical sub texts the project manager. Don't retype it. Show the AI the screenshot.
 
----
-
-## What you need
-
-- A new chat in your company AI account
-- The picture below: a screenshot of a text thread from the mechanical sub
+> 📋 means **copy the gray box, paste it into your chat, and send.** To copy, tap the two-squares icon in the top right corner of the box. ✏️ means **you type something of your own** before you send.
 
 ---
 
-## Step 1: Copy the picture into your chat
+## Steps
 
-Here is the screenshot. It is a made-up text thread for AI training.
+### Step 1: Open a new chat
+
+You can start here. You don't need anything from an earlier activity.
+
+### Step 2: Put this picture into your chat. Do not send yet
+
+This is the screenshot. It is a made-up text thread for AI training.
 
 ![Text thread from Greg Ostrowski at Hartline Mechanical](<../job-packet/06 Text from Hartline Mechanical.png>)
 
-Get it into your chat:
+- **iPad:** press and hold the picture, then tap **Copy**. In your AI app, tap the message box, tap it again, and choose **Paste**.
+- **Laptop:** right-click the picture and choose **Copy image**. Click in the message box and press **Ctrl + V** (Command + V on a Mac).
+- **Won't paste?** Save the picture instead (iPad: press and hold, **Save to Photos**. Laptop: right-click, **Save image as**). Then attach it with the plus sign or paperclip next to the message box.
 
-- **iPad:** tap **Copy picture** under the screenshot (or press and hold the picture and tap **Copy**). In your AI app, tap the message box, tap it again, and choose **Paste**. The picture shows up in the message box.
-- **Laptop:** click **Copy picture**, click in the message box, and press **Ctrl + V** (Command + V on a Mac). Or right-click the picture, choose **Copy image**, and paste.
+**You should see:** a small copy of the picture sitting in the message box.
 
-Then copy this prompt into the same message, under the picture, and send:
+### Step 3: 📋 Copy this box, paste it in the same message under the picture, and send
 
 ```
 Here is a picture. Tell me what's going on, what matters most, and what I should do next. If you can't read part of it, say so instead of guessing.
 ```
 
-**You should now see:** a plain-English read of the text thread and a next step.
+**You should see:** a plain-English read of the text thread, and a next step.
 
----
+### Step 4: 📋 Same chat. Copy, paste and send
 
-## Check it
-
-Now give it two job documents to compare against. In the same chat, copy and send this box:
+This box gives the AI two job documents to compare the text against.
 
 ```
 Here are two documents for the same job. Does anything in the text thread conflict with the project summary or the rooftop unit spec?
@@ -165,15 +163,19 @@ A. Provide 4 hours of training for District maintenance staff, on site. Video re
 End of section
 ```
 
-Look for two things. How many rooftop units does the text say, and how many does the project summary say? What does the spec say about the controllers?
+### Step 5: Check it yourself
 
-> **Tip:** look at the top of the screenshot. The first bubble starts in the middle of a message. Did the AI say so, or fill in the rest?
+No AI for this step. Look at the picture and the AI's answers.
+
+- How many rooftop units does the text say? How many does the project summary say?
+- What does the spec say about the controllers?
+- The first bubble starts in the middle of a message. Did the AI say so, or did it fill in the rest?
 
 ---
 
-## Go further
+## Done early? Go further
 
-**What does it actually see?** Start a new chat, paste the picture again, and send:
+**What does it actually see?** 📋 Open a new chat, put the picture in again, then copy, paste and send:
 
 ```
 Before you explain, list exactly what you can see in the picture, and nothing else.
@@ -181,28 +183,19 @@ Before you explain, list exactly what you can see in the picture, and nothing el
 
 Compare that list with the picture. Did it "see" something that isn't there?
 
-**Your own screenshot.** Take a screenshot of part of a spreadsheet or a schedule on your device and ask:
+**Your own screenshot.** ✏️ Take a screenshot of part of a spreadsheet or schedule on your device (nothing private), put it in a new chat, and send this with it:
 
 ```
 What stands out in this? What would you ask about first?
 ```
 
-> **Tip:** on an iPad, press the top button and a volume button together to take a screenshot. Tap the little picture that appears, tap **Done**, and choose **Copy and Delete**. Then paste it into the chat.
-
-Want to try it with a photo from your phone? That's [homework](../homework/photo-from-your-phone.md).
-
----
-
-## The point
-
-A picture beats a paragraph. It is faster than typing out what you see, and the AI can still misread it.
+A photo from your phone is [homework](../homework/photo-from-your-phone.md).
 
 ---
 
 ## If it doesn't work
 
-- **The picture won't paste.** Press and hold the screenshot on this page, tap **Save to Photos**, then attach it from Photos with the plus sign or paperclip next to the message box.
-- **It says it can't read images.** Your account may not have that turned on. Use the typed-out version below instead, and look on with a neighbor for the picture part.
+- **It says it can't read images.** Your account may not have that turned on. Use the typed-out version below, and look on with a neighbor for the picture part.
 
 <details>
 <summary>Typed-out version of the text thread (only if pictures won't work)</summary>

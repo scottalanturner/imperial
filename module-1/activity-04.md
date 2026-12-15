@@ -1,25 +1,24 @@
 # Activity 4: Ask the Spec, Then Prove It
 
-**Module 1: Make It Yours**
+**Module 1: Make It Yours** · About 8 minutes
 
-Ask the AI a real question about the job. Then make it show its work. This is the first time the AI hands you a fact that could be wrong, so this is where checking starts.
+> **The one thing:** Make it show where the answer came from. Then look yourself.
 
-> **Starting fresh?**
->
-> Everything you need is on this page. Open a new chat and copy the box in Step 1. You can do this activity without finishing any earlier one.
+This is the first time the AI hands you a fact that could be wrong. It sounds just as sure when it is wrong, so this is where checking starts.
 
----
-
-## What you need
-
-- A new chat in your company AI account (or the School Job project from Activity 3)
-- This page. The rooftop unit spec is in the Step 1 box.
+> 📋 means **copy the gray box, paste it into your chat, and send.** To copy, tap the two-squares icon in the top right corner of the box. ✏️ means **you type something of your own** before you send.
 
 ---
 
-## Step 1: Ask
+## Steps
 
-Start a new chat. Copy this box, paste it, and send. The question is at the top and the spec is underneath.
+### Step 1: Open a new chat
+
+You can start here. You don't need anything from an earlier activity.
+
+### Step 2: 📋 Copy this box, paste it, and send
+
+The question is at the top. The rooftop unit spec is underneath.
 
 ```
 What does the spec below require for the rooftop units and their submittals? Name the paragraph number you got each requirement from, like 1.3.A.
@@ -98,31 +97,29 @@ A. Provide 4 hours of training for District maintenance staff, on site. Video re
 End of section
 ```
 
----
+**You should see:** a list of requirements, each with a paragraph number like 1.3.A.
 
-## Step 2: Have it check itself against the source
-
-In the same chat, send this:
+### Step 3: 📋 Same chat. Copy, paste and send
 
 ```
 Check your last answer against the spec. For each requirement, quote the line that supports it. If you cannot find one, mark it UNSUPPORTED.
 ```
 
+**You should see:** each requirement with a quoted line from the spec, or the word UNSUPPORTED.
+
+### Step 4: Check one yourself
+
+No AI for this step. Pick one requirement. Scroll up to the spec in the Step 2 box and find that paragraph. Is the requirement really there, and does it say what the AI said?
+
+> **Tip:** use **Find on Page** to jump to the AI's quote. On an iPad, tap the share button in Safari and choose **Find on Page**. On a laptop, press **Ctrl + F** (Command + F on a Mac). Type a few words from the quote.
+
+**You should end with:** one requirement you confirmed with your own eyes.
+
 ---
 
-## Step 3: You check
+## Done early? Go further
 
-Scroll back up to the spec in the Step 1 box. Go to a paragraph the AI named. Is the requirement really there, and does it say what the AI said it says?
-
-> **Tip:** use **Find on Page** to jump to the AI's quote. On an iPad, tap the **aA** or share button in Safari and choose **Find on Page**. On a laptop, press **Ctrl + F** (Command + F on a Mac). Type a few words from the quote.
-
-**You should now see:** at least one requirement you confirmed with your own eyes in the spec.
-
----
-
-## Go further
-
-Give it a second document and look for conflicts. In the same chat, copy and send this box:
+📋 Same chat. This box adds a second document and asks whether the two disagree. Copy, paste and send.
 
 ```
 Here is a second document for the same job. Do any two documents disagree with each other? List each conflict with both sources and the section or heading in each.
@@ -174,7 +171,7 @@ OPEN ITEMS THIS MONTH
 - Next project. The district has issued an RFQ for a 6th grade wing addition at Saltgrass Creek Middle School. Responses are due January 22, 2027.
 ```
 
-Hint: there is at least one. Did the AI find it?
+There is at least one conflict. Did the AI find it?
 
 <details>
 <summary>Answer</summary>
@@ -187,19 +184,11 @@ A second one: the summary has the units delivered January 18 and set by crane Ja
 
 ---
 
-## The point
-
-From here on, every activity ends with a check. The AI sounds just as sure when it is wrong. A section number it can't back up is a red flag, not a detail.
-
----
-
 ## If it doesn't work
 
-- **The answer has no section numbers.** Ask again: "Name the paragraph number for each one."
-- **The Copy button does nothing.** Press and hold inside the box, tap **Select All**, then **Copy**.
+- **The answer has no paragraph numbers.** Type: `Name the paragraph number for each one.`
+- **You can't find the copy icon.** Press and hold inside the gray box, choose **Select All**, then **Copy**.
 
 ---
 
-## That's Module 1
-
-[← Activity 3](activity-03.md) · [Back to Module 1](README.md) · [Next: Module 2, Beyond the Chat Box →](../module-2/README.md)
+[← Activity 3](activity-03.md) · [Next: Activity 5, Teach It Who You Are →](activity-05.md)

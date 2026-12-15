@@ -1,36 +1,22 @@
-# Homework: Ramble to Report
+# Activity 6: Ramble to Report
 
-**About 12 minutes**
+**Module 1: Make It Yours** · About 8 minutes
 
-Talk through your day and get a daily report back. The owner's rep reads the daily report to decide one thing: are we on schedule for August?
+> **The one thing:** The AI writes the report fast. You make sure every number is real.
 
----
+The superintendent's notes for the day are a mess. The owner's rep reads the daily report to decide one thing: are we on schedule for August?
 
-## What you need
-
-- A new chat in your company AI account
-- One of these:
-  - **Talk.** Use your voice (see [Talk, Don't Type](talk-dont-type.md)) and talk through the day as if you walked the site. Say crew counts and a sign-in number, so you have numbers to check.
-  - **Paste.** Rather not talk out loud? Use the **Paste version** box below. The superintendent's notes are already in it.
+> 📋 means **copy the gray box, paste it into your chat, and send.** To copy, tap the two-squares icon in the top right corner of the box. ✏️ means **you type something of your own** before you send.
 
 ---
 
-## Step 1: Use all four parts of the pattern
+## Steps
 
-**Talk version.** Start a new chat. Copy this prompt, paste it, then talk where it says, and send.
+### Step 1: Open a new chat
 
-```
-Goal: a daily report for Thursday, December 10 on the school job.
-Reader: the owner's rep, who reads it to judge whether we are on schedule for the August opening.
-Process: first list what a good daily report covers (weather, crew counts, work done, deliveries, problems, safety). Then write it in that order.
-Check: at the end, list every number in the report and where it came from.
+### Step 2: 📋 Copy this box, paste it, and send
 
-Use only my notes for what happened today.
-
-Here are my notes: [talk here]
-```
-
-**Paste version.** Start a new chat. Copy this box, paste it, and send.
+The prompt is at the top, with all four parts of the pattern. The superintendent's notes are underneath.
 
 ```
 Goal: a daily report for Thursday, December 10 on the school job.
@@ -60,15 +46,13 @@ oh and the principal from the old school called about the noise during testing n
 ok that's it, tomorrow, more rain maybe in the afternoon.
 ```
 
-**You should now see:** a daily report in sections, with a list of numbers and their sources at the end.
+**You should see:** a daily report in sections, and at the end a list of every number and where it came from.
 
----
+### Step 3: Check the numbers yourself
 
-## Check it
+No AI for this step. Go down the number list at the end of the report. Every number should trace back to the notes in the Step 2 box.
 
-Go down the number list. Every number should trace to your notes. Any number that doesn't comes out.
-
-> **Tip:** add up the crew counts yourself, including Fieldmark's own three laborers, and compare the total with the sign-in sheet number in the notes. Did the AI notice they don't match?
+Then add up the crew counts yourself, including Fieldmark's own three laborers. Compare your total with the sign-in sheet number in the notes.
 
 <details>
 <summary>Answer</summary>
@@ -79,35 +63,55 @@ The bigger story for the owner's rep is the drywall crew: 6 on site, and 14 were
 
 </details>
 
+### Step 4: ✏️ Same chat. If a number is wrong or made up, tell it
+
+Type what is wrong and ask it to fix it. For example:
+
+`The notes say 45 signed in, not 46. Fix that and tell me where each crew number came from.`
+
 ---
 
-## Go further
+## Rather talk than type? Talk version
 
-Make it reusable for tomorrow:
+Use this instead of Step 2 if your microphone already works.
+
+1. Open a new chat.
+2. ✏️ Copy this box and paste it. Do not send yet.
+3. Tap at the end, where it says `[talk here]`. Turn on your microphone and talk through a day on site. Say crew counts and a sign-in number, so you have numbers to check.
+4. Send.
+
+```
+Goal: a daily report for Thursday, December 10 on the school job.
+Reader: the owner's rep, who reads it to judge whether we are on schedule for the August opening.
+Process: first list what a good daily report covers (weather, crew counts, work done, deliveries, problems, safety). Then write it in that order.
+Check: at the end, list every number in the report and where it came from.
+
+Use only my notes for what happened today.
+
+Here are my notes: [talk here]
+```
+
+Turning on your microphone is [homework](../homework/talk-dont-type.md) if you have not done it yet.
+
+---
+
+## Done early? Go further
+
+📋 Same chat. Copy, paste and send:
 
 ```
 Turn this into a template I can reuse for tomorrow's report, with blanks in [brackets] for what changes.
 ```
 
-Or try your whole week, in a new chat:
-
-```
-Here is my week, in my own words: [talk]. Turn it into an end-of-week wrap-up for my manager: five bullets on what got done, then my open questions.
-```
-
----
-
-## The point
-
-The AI wrote it fast. You made sure every number was real. That is the job.
-
 ---
 
 ## If it doesn't work
 
-- **The report is missing a section.** Ask for it by name: "Add a safety section."
-- **There's no number list at the end.** Ask again: "List every number in the report and where it came from."
+- **The report is missing a section.** Ask for it by name: `Add a safety section.`
+- **There is no number list at the end.** Type: `List every number in the report and where it came from.`
 
 ---
 
-[← Back to Homework](README.md)
+## That's Module 1
+
+[← Activity 5](activity-05.md) · [Back to Module 1](README.md) · [Next: Module 2, Beyond the Chat Box →](../module-2/README.md)

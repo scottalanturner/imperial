@@ -1,33 +1,71 @@
 # Activity 1: Choose One: RFI, RFQ Checklist, or Lookahead Check
 
-**Module 3: Make It, Check It, Share It**
+**Module 3: Make It, Check It, Share It** · About 10 minutes
 
-Three real work products. Pick the route that matches your job and do one. If you finish early, do a second.
+> **The one thing:** Check what the AI left out, not only what it wrote.
+
+Three real work products. Pick the one closest to your job and do that one.
+
+> 📋 means **copy the gray box, paste it into your chat, and send.** To copy, tap the two-squares icon in the top right corner of the box. ✏️ means **you type something of your own** before you send.
+
+---
+
+## Steps
+
+### Step 1: Pick one route
 
 | Route | Best for | What you make |
 |---|---|---|
-| [A. RFI](#route-a-rfi) | Project engineers | An RFI asking the engineer to approve field-installed controllers |
-| [B. RFQ checklist](#route-b-rfq-checklist) | Proposal, marketing and office people | A checklist of everything the district's RFQ asks for |
-| [C. Lookahead check](#route-c-lookahead-check) | Field and project people | The missing pieces in the three-week lookahead |
+| **A. RFI** | Project engineers | An RFI asking the engineer to approve field-installed controllers |
+| **B. RFQ checklist** | Proposal, marketing and office people | A checklist of everything the district's RFQ asks for |
+| **C. Lookahead check** | Field and project people | The missing pieces in the three-week lookahead |
 
-> **Starting fresh?**
->
-> Everything you need is on this page. Each route's box holds the prompt and the documents. Open a new chat and copy the box for your route. You can do this activity without finishing any earlier one.
+### Step 2: Open a new chat
+
+You can start here. You don't need anything from an earlier activity.
+
+### Step 3: 📋 Copy the box for your route, paste it, and send
+
+The boxes are below, under **The route boxes**. Each one holds the prompt and the job documents it needs.
+
+**You should see:**
+- **Route A:** the steps an experienced project engineer would follow, then an RFI with one clear question and a date an answer is needed.
+- **Route B:** a checklist grouped by section, each item with its section number.
+- **Route C:** a list of missing steps.
+
+### Step 4: 📋 Same chat. Ask what it left out
+
+**Routes A and B,** copy, paste and send:
+
+```
+Go back through the source one section at a time. List anything that should be in my draft but isn't.
+```
+
+**Route C,** copy, paste and send this one instead:
+
+```
+For each gap you found, name the lines on the schedule or the words in the text message that prove it.
+```
+
+### Step 5: Read what came back
+
+No AI for this step. Did the second pass find something the first pass missed? In Module 1 you checked that what the AI wrote was really in the source. This is the other direction: what it left out.
+
+<details>
+<summary>Route C answer: the two gaps planted in the lookahead</summary>
+
+1. Tape and finish is missing. Hanging drywall ends 12/18 and priming starts 12/22, with nothing in between. The AI can find this one from the schedule alone.
+2. The rooftop unit decision is missing. The mechanical sub's text asks for a yes or no by Wednesday 12/16, and the engineer has to sign off first. Neither is on the plan. The AI can only find this one because the box includes the text messages.
+
+</details>
 
 ---
 
-## What you need
+## The route boxes
 
-- A new chat in your company AI account
-- This page. Pick your route below.
-
----
-
-## Route A: RFI
+### Route A: RFI
 
 The mechanical sub's text says the factory can ship the rooftop units on time, but only without the factory-installed controllers the spec requires. Only the engineer can approve that change.
-
-Start a new chat. Copy this box, paste it, and send. It holds the rooftop unit spec and the mechanical sub's text messages, typed out.
 
 ```
 Goal: an RFI asking the engineer to approve field-installed controllers on the rooftop units, so they can ship on time.
@@ -125,13 +163,7 @@ Dana: Will call at 10:15
 (Read 7:51 AM)
 ```
 
-**You should now see:** first the steps an experienced project engineer would follow, then an RFI with one clear question and a date an answer is needed.
-
----
-
-## Route B: RFQ checklist
-
-Start a new chat. Copy this box, paste it, and send. It holds the district's RFQ.
+### Route B: RFQ checklist
 
 ```
 Goal: a checklist for our response to the district's RFQ for the 6th grade wing.
@@ -200,13 +232,7 @@ G. Tab G, References: three owner references from projects in Tab B, with a curr
 Sections 7 to 11 (terms and conditions, insurance, forms and attachments) are not included in this excerpt.
 ```
 
-**You should now see:** a checklist grouped by section, each item with its section number.
-
----
-
-## Route C: Lookahead check
-
-Start a new chat. Copy this box, paste it, and send. It holds the three-week lookahead and the mechanical sub's text messages, typed out.
+### Route C: Lookahead check
 
 ```
 What dependencies are missing from this plan? Check it against the mechanical sub's text messages.
@@ -253,64 +279,26 @@ Dana: Will call at 10:15
 (Read 7:51 AM)
 ```
 
-**You should now see:** a list of missing steps.
+---
 
-**Go further, in the same chat.** Pick one gap it found, then:
+## Done early? Go further
+
+**Do a second route.** Open a new chat and start again at Step 3.
+
+**Route C only.** ✏️ Same chat. Copy this box and paste it. Replace `[the gap]` with one gap the AI found. Then send.
 
 ```
 How does [the gap] affect the August opening?
 ```
 
-```
-Give me a milestone timeline that closes this gap.
-```
-
-> **Tip:** the lookahead has two gaps planted in it. Did the AI find both?
-
-<details>
-<summary>Answer</summary>
-
-1. Tape and finish is missing. Hanging drywall ends 12/18 and priming starts 12/22, with nothing in between. The AI can find this one from the schedule alone.
-2. The rooftop unit decision is missing. The mechanical sub's text asks for a yes or no by Wednesday 12/16, and the engineer has to sign off first. Neither is on the plan. The AI can only find this one if it has the mechanical sub's text messages.
-
-</details>
-
----
-
-## Check it
-
-In Module 1 you checked that what the AI wrote was really in the source. Now check the other way: what it left out.
-
-```
-Go back through the source one section at a time. List anything that should be in my draft but isn't.
-```
-
-Route C, ask this instead:
-
-```
-For each gap you found, name the lines on the schedule or the words in the text message that prove it.
-```
-
----
-
-## Go further
-
-Done early? Do a second route.
-
----
-
-## The point
-
-What the AI leaves out is as dangerous as what it makes up. And it can only find what you gave it.
-
 ---
 
 ## If it doesn't work
 
-- **It answers from general knowledge, not the documents.** Say: "Use only the documents I gave you."
-- **The checklist is short.** Ask: "Go through Section 3 again, line by line."
-- **Route C finds only one gap.** Check that the text messages from the mechanical sub made it into the chat. They are at the bottom of the box.
+- **It answers from general knowledge, not the documents.** Type: `Use only the documents I gave you.`
+- **The checklist is short.** Type: `Go through Section 3 again, line by line.`
+- **Route C finds only one gap.** Check that the whole box pasted. The text messages are at the bottom of it.
 
 ---
 
-[← Back to Module 3](README.md) · [Next: Activity 2, Question the Cost Report →](activity-02.md)
+[← Back to Module 3](README.md) · [Next: Activity 2, Check It, Then Fix It →](activity-02.md)

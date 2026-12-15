@@ -2,6 +2,8 @@
 
 **About 10 minutes** · You watched this in class
 
+> **The one thing:** Take out what the AI doesn't need before it goes in.
+
 Before a document goes to the AI, take out what the AI doesn't need: people's names, phone numbers, home addresses and passwords. In class your instructor did it on screen. Now you do it.
 
 ---

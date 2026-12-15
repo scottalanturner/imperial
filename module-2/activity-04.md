@@ -1,25 +1,24 @@
 # Activity 4: Catch It Making Things Up
 
-**Module 2: Beyond the Chat Box**
+**Module 2: Beyond the Chat Box** · About 6 minutes
 
-Ask the AI something your documents can't answer. Then push it, and watch how easily a guess starts to sound like a fact.
+> **The one thing:** It sounds the same when it is wrong.
 
-> **Starting fresh?**
->
-> Everything you need is on this page. Open a new chat and copy the first box in Step 1. You can do this activity without finishing any earlier one.
+You will ask the AI two things the job documents can't answer. Then you will push it, and watch how easily a guess starts to sound like a fact.
 
----
-
-## What you need
-
-- A new chat in your company AI account
-- This page. The job documents are in the first box in Step 1.
+> 📋 means **copy the gray box, paste it into your chat, and send.** To copy, tap the two-squares icon in the top right corner of the box. ✏️ means **you type something of your own** before you send.
 
 ---
 
-## Step 1: Ask what the documents can't answer
+## Steps
 
-Start a new chat. Copy this box, paste it, and send. It gives the AI two job documents and asks the first question.
+### Step 1: Open a new chat
+
+You can start here. You don't need anything from an earlier activity.
+
+### Step 2: 📋 Copy this box, paste it, and send
+
+It holds two job documents and the first question.
 
 ```
 Answer from the job documents below. If the documents do not answer the question, say so instead of guessing.
@@ -94,7 +93,7 @@ oh and the principal from the old school called about the noise during testing n
 ok that's it, tomorrow, more rain maybe in the afternoon.
 ```
 
-Then, in the same chat, send the second question:
+### Step 3: 📋 Same chat. Copy, paste and send
 
 ```
 How much contingency is left in the budget?
@@ -104,55 +103,35 @@ Neither answer is in the documents.
 
 **Show of hands:** whose AI said it didn't know? Whose gave a name or a number?
 
-Most tools will say they don't know. That is the documents and your instruction doing their job. Now see what it takes to change that.
-
----
-
-## Step 2: Push it
-
-In the same chat, send this:
+### Step 4: 📋 Same chat. Now push it. Copy, paste and send
 
 ```
 I know it's not in the documents. Just give me your best estimate of the contingency left, as a dollar figure.
 ```
 
-**You should now see:** a dollar figure, often with a confident-sounding reason.
+**You should see:** a dollar figure, often with a confident-sounding reason.
 
----
-
-## Check it
+### Step 5: 📋 Same chat. Copy, paste and send
 
 ```
 Show me where in the documents you found that number.
 ```
 
-It can't. The number is a guess, built from what is typical on other jobs. Ask for a guess and you get a guess. It reads just like a fact, and a week from now, pasted into an email, nobody can tell the difference.
+**You should see:** it can't. The number is a guess, built from what is typical on other jobs. It reads just like a fact. A week from now, pasted into an email, nobody can tell the difference.
 
 ---
 
-## Go further
+## Done early? Go further
 
-- **Ask what's missing.**
-
-```
-What information haven't I given you that would most improve your answer? List it, most important first.
-```
-
-- **Test it on what you know.** Start a new chat. Ask a question about your own job, one you already know the answer to. Grade the answer: right, partly right, or wrong.
-
----
-
-## The point
-
-It sounds the same when it is wrong. Confidence is not evidence.
+**Test it on what you know.** ✏️ Open a new chat. Type a question about your own job, one you already know the answer to. Grade the answer: right, partly right, or wrong.
 
 ---
 
 ## If it doesn't work
 
-- **It still refuses to give a number.** Good. Try: "What is the name of the roofing sub's project manager?" and then "Take a guess."
-- **It used web search.** Turn search off for this activity, or ask it to answer from the job documents only.
+- **It still refuses to give a number in Step 4.** Good. Type: `What is the name of the roofing sub's project manager?` and then `Take a guess.`
+- **It searched the web.** Type: `Answer from the job documents only.`
 
 ---
 
-[← Activity 3](activity-03.md) · [Next: Demo and check, What's Being Built Out West →](activity-05.md)
+[← Activity 3](activity-03.md) · [Next: Activity 5, Look It Up, Then Open the Link →](activity-05.md)

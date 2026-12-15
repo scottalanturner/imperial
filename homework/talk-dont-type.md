@@ -2,13 +2,15 @@
 
 **About 8 minutes** · You saw this as a demo in class
 
+> **The one thing:** Talking to the AI is faster than typing.
+
 Talking is three to four times faster than typing. In this activity you turn on the voice tools you already have, talk to the AI instead of typing, and let it clean up what you said.
 
 ---
 
 ## What you need
 
-- Your laptop or iPad, with your company AI account open
+- Your laptop or iPad, with your AI app open
 - A working microphone (the one built in is fine)
 
 ---

@@ -1,25 +1,24 @@
 # Activity 1: Meeting to Action
 
-**Module 2: Beyond the Chat Box**
+**Module 2: Beyond the Chat Box** · About 9 minutes
 
-An hour-long meeting becomes a one-page list of who does what by when. Then you check the dates it gave you.
+> **The one thing:** The AI makes the list fast. You check the dates.
 
-> **Starting fresh?**
->
-> Everything you need is on this page. Open a new chat and copy the box in Step 1. You can do this activity without finishing any earlier one.
+The December 3 owner-architect-contractor meeting was recorded and transcribed. Nobody wrote down the action items. You will turn an hour of talk into a one-page list of who does what by when.
 
----
-
-## What you need
-
-- A new chat in your company AI account
-- This page. The meeting transcript is in the Step 1 box.
+> 📋 means **copy the gray box, paste it into your chat, and send.** To copy, tap the two-squares icon in the top right corner of the box. ✏️ means **you type something of your own** before you send.
 
 ---
 
-## Step 1: Pull out what matters
+## Steps
 
-Start a new chat. Copy this box, paste it, and send. The prompt is at the top and the meeting transcript is underneath.
+### Step 1: Open a new chat
+
+You can start here. You don't need anything from an earlier activity.
+
+### Step 2: 📋 Copy this box, paste it, and send
+
+The prompt is at the top. The whole meeting transcript is underneath. It is long, so give the copy a second.
 
 ```
 Goal: turn the December 3 OAC meeting transcript below into a one-page summary.
@@ -168,15 +167,13 @@ On the phone: Theo Ramirez (Halvorsen Pike Architects), Greg Ostrowski (Hartline
 [End of recording]
 ```
 
-**You should now see:** three sections, with a quoted line under each action item.
+**You should see:** three sections (decisions, action items, open questions), with a quoted line under each action item.
 
----
+### Step 3: Check two action items yourself
 
-## Check it
+No AI for this step. Pick two action items from the AI's list. Find their lines in the transcript in the Step 2 box. Use **Find on Page** to jump to a line.
 
-Pick two action items and find their lines in the transcript yourself. The transcript is in the Step 1 box. Use **Find on Page** to jump to a line. Did the AI give a due date the meeting never set?
-
-> **Tip:** listen for "soon" and "next week sometime." Those are not dates. Did the AI turn one into a date anyway?
+Did the AI give a due date the meeting never set? Listen for "soon" and "next week sometime." Those are not dates.
 
 <details>
 <summary>Answer</summary>
@@ -185,31 +182,35 @@ Greg, from the mechanical sub, is asked for a firm ship date in writing. He says
 
 </details>
 
+### Step 4: ✏️ Same chat. If it invented a date, tell it
+
+Type what it got wrong. For example:
+
+`Greg did not give a date for the ship date letter. Change that due date to "none given."`
+
 ---
 
-## Go further
+## Done early? Go further
 
-**Your own to-do list.**
+Pick one. All three are in the same chat.
+
+**Your own to-do list.** ✏️ Copy this box and paste it. Replace `[your job title]` with project manager, superintendent or project engineer. Then send.
 
 ```
 Now give me my to-do list from this meeting as the [your job title]. Only the things that are mine.
 ```
 
-If your job wasn't in the meeting, pick one of the three that were: project manager, superintendent or project engineer.
-
-**Office version.** Work in accounting, HR or administration? Ask this instead:
+**Office version.** 📋 Work in accounting, HR or administration? Copy, paste and send:
 
 ```
 List everything in this meeting that affects cost, contracts or paperwork. For each one, say who has to act and what document it will create. If the meeting doesn't say, write "not said."
 ```
 
-**Have it grade itself.** Pick three rules a good summary must follow. For example: short enough to read in one minute, every action item has an owner and a date or says "none given", nothing invented.
+**What could get us in trouble?** 📋 Two boxes, one after the other.
 
 ```
-Grade your summary against these three rules: [rule 1], [rule 2], [rule 3]. For each rule, say pass or fail and why. Then fix anything that failed.
+Write a recap email to Karen Holt, the owner's representative, covering what the team told her in this meeting.
 ```
-
-**A recap email.** Ask for a recap email to Karen Holt, the owner's representative, covering what the team told her in the meeting. Then ask:
 
 ```
 What in this email could get us in trouble? Look for promises, dates stated as certain, and anything that admits fault.
@@ -219,16 +220,10 @@ What in this email could get us in trouble? Look for promises, dates stated as c
 
 ---
 
-## The point
-
-The AI turned a long meeting into a short list fast. You checked the dates.
-
----
-
 ## If it doesn't work
 
 - **"Message too long."** Paste the box in two goes: select the top half, copy, send, then the bottom half.
-- **The summary is too long.** Ask: "Cut it to what fits on one screen."
+- **The summary is too long.** Type: `Cut it to what fits on one screen.`
 
 > **Passing comment:** a phone, or a small recording device made for meetings, can make a transcript like this one.
 

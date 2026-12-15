@@ -1,133 +1,175 @@
-# Activity 2: Question the Cost Report
+# Activity 2: Check It, Then Fix It
 
-**Module 3: Make It, Check It, Share It**
+**Module 3: Make It, Check It, Share It** · About 9 minutes
 
-The AI is good at reading a table and telling you what stands out. It is weak at long chains of math. Ask it about the money, then check its numbers yourself in Excel.
+> **The one thing:** "AI checked it" is not "someone checked it."
 
-> **Starting fresh?**
->
-> Everything you need is on this page. Open a new chat and copy the box in Step 1. You can do this activity without finishing any earlier one.
+Someone used AI to write an announcement about the beam signing. It reads well. It is going out Friday. It has five mistakes in it.
 
----
+The AI tends to agree with you. The prompt below is how you get it to stop. Then you check it yourself.
 
-## What you need
-
-- A new chat in your company AI account
-- This page. The cost report is in the Step 1 box.
-- For the Excel check in Step 2: a laptop with Excel, and the [cost report spreadsheet](<../job-packet/08 Cost Report Nov 30.xlsx>). On an iPad, skip to the answer under Step 2.
+> 📋 means **copy the gray box, paste it into your chat, and send.** To copy, tap the two-squares icon in the top right corner of the box. ✏️ means **you type something of your own** before you send.
 
 ---
 
-## Step 1: Ask about the money
+## Steps
 
-Start a new chat. Copy this box, paste it, and send.
+### Step 1: Open a new chat
+
+A new chat has no stake in defending the draft. You don't need anything from an earlier activity.
+
+### Step 2: 📋 Copy this box, paste it, and send
+
+One box holds everything: the request at the top, then the project summary, the mechanical sub's text messages, the part of the December 3 meeting about the beam signing, and the draft announcement at the bottom.
 
 ```
-Which lines in this cost report are over budget, by how much each, and what is the total overrun? Show your math for each line.
+Tell me what is wrong with the draft announcement at the bottom of this message. Check every fact in it against the job documents above it. Make the strongest case against sending it as written, and don't agree to be polite.
 
-This is a made-up job document for AI training. The "Row" column is the row number in the spreadsheet.
+These are made-up job documents for AI training.
 
-=== DOCUMENT: 08 Cost Report Nov 30 ===
-Monthly Cost Report: Saltgrass Creek Elementary School
-Fieldmark Construction. Period ending November 30, 2026. Direct cost of the work only. Fee, insurance, bonds and contingencies are tracked separately and are not shown.
+=== DOCUMENT: 01 Project Summary ===
+Project Summary: Saltgrass Creek Elementary School
+Fieldmark Construction. Updated December 7, 2026.
 
-Row | Cost code | Description | Revised budget | Committed to date | Projected cost at completion | Variance (budget minus projected) | Notes
-6 | 01 | General conditions | 2,450,000 | 1,890,000 | 2,610,000 | -160,000 | Rain delays. 18 of 20 weather days used.
-7 | 02 | Sitework and utilities | 1,980,000 | 1,952,000 | 2,045,000 | -65,000 | East swale regraded twice.
-8 | 03 | Concrete | 2,860,000 | 2,838,500 | 2,838,500 | 21,500
-9 | 04 | Masonry | 1,740,000 | 1,702,000 | 1,740,000 | 0
-10 | 05 | Structural and miscellaneous steel | 2,310,000 | 2,296,000 | 2,296,000 | 14,000
-11 | 06 | Rough carpentry | 420,000 | 398,000 | 431,500 | -11,500
-12 | 07 | Roofing and waterproofing | 1,520,000 | 1,488,000 | 1,520,000 | 0
-13 | 08A | Doors, frames and hardware | 980,000 | 912,000 | 1,052,000 | -72,000 | Includes six card readers requested by the district. Change order pending.
-14 | 08B | Storefront, curtain wall and glazing | 1,640,000 | 1,611,000 | 1,698,000 | -58,000 | Curtain wall glass delivery delays.
-15 | 09A | Framing, drywall and ceilings | 2,290,000 | 2,264,000 | 2,290,000 | 0 | Second crew cost to be backcharged if used.
-16 | 09B | Flooring and paint | 1,310,000 | 1,180,000 | 1,296,000 | 14,000
-17 | 10 | Specialties and equipment | 1,050,000 | 1,005,000 | 1,050,000 | 0
-18 | 21-22 | Fire protection and plumbing | 1,690,000 | 1,655,000 | 1,702,000 | -12,000
-19 | 23 | HVAC | 4,380,000 | 4,310,000 | 4,394,000 | -14,000 | Rooftop unit options under review.
-20 | 26-28 | Electrical and low voltage | 3,160,000 | 3,065,000 | 3,236,000 | -76,000
-21 |  | Subtotal: mechanical, electrical and plumbing (codes 21 to 28) | 9,230,000 | 9,030,000 | 9,332,000 | -102,000
-22 |  | Total direct cost of the work | 29,780,000 | 28,566,500 | 30,199,000 | -419,000
+THE JOB
+Project: Saltgrass Creek Elementary School (replacement campus)
+Owner: Saltgrass Creek Independent School District (2025 bond program)
+Location: 1400 Prairie Ridge Road, Saltgrass, Texas
+Contractor: Fieldmark Construction, construction manager at risk
+Architect: Halvorsen Pike Architects
+MEP engineer: Cordell Engineering Group
+Size: 78,400 square feet, two stories
+Program: 34 classrooms (pre-K through 5th grade), gym, cafeteria, library, administration. Built for 750 students.
+Guaranteed maximum price: $31,800,000
+
+THE SITE
+The new school is going up next to the existing Saltgrass Creek Elementary, which stays open with classes in session until the new building is finished. The old building will be torn down in summer 2027 after the move. Construction traffic, noise and crane picks have to work around school hours: arrival is 7:15 to 7:45 a.m. and dismissal is 2:50 to 3:20 p.m.
+
+SCHEDULE
+Notice to proceed: February 2, 2026
+Building dry-in: January 29, 2027
+Rooftop units delivered: January 18, 2027
+Rooftop units set by crane (Saturday pick): January 23, 2027
+Permanent power: February 15, 2027
+Substantial completion: July 9, 2027
+District move-in and furniture: July 12 to August 6, 2027
+First day of school: August 17, 2027
+Status: about 60% complete. Rain has used 18 of the 20 weather days carried in the schedule, so there is almost no cushion left.
+Rooftop units: 5 packaged rooftop units (RTU-1 through RTU-5) serve the classroom wings, cafeteria and gym.
+
+KEY PEOPLE
+Dana Whitfield, Project manager, Fieldmark Construction
+Ray Delgado, Superintendent, Fieldmark Construction
+Marcus Lee, Project engineer, Fieldmark Construction
+Karen Holt, Bond program manager (owner's representative), Saltgrass Creek ISD
+Theo Ramirez, Project architect, Halvorsen Pike Architects
+Greg Ostrowski, Project manager, mechanical, Hartline Mechanical
+Tasha Brooks, Project manager, framing and drywall, Ridgeway Interiors
+
+OPEN ITEMS THIS MONTH
+- Rooftop unit delivery. Hartline is checking a possible delay at the factory. Any slip past January 18 moves the crane pick and threatens dry-in.
+- RFI 047, gym slab. The slab edge elevation on the structural drawings does not match the architectural drawings at the gym entry. Waiting on the architect.
+- Second floor east wing. Framing and drywall for classrooms 201 to 214 are behind. The above-ceiling inspection is set for December 21.
+- Beam signing. The final roof beam for the gym goes up Friday, January 8, 2027. Students, teachers and board members will sign it.
+- Next project. The district has issued an RFQ for a 6th grade wing addition at Saltgrass Creek Middle School. Responses are due January 22, 2027.
+
+=== DOCUMENT: 06 Text from Hartline Mechanical (typed out from a phone screenshot) ===
+Text thread with Greg Ostrowski, Hartline Mechanical. The screenshot starts partway through an earlier message.
+
+Greg (earlier message, cut off at the top of the screenshot): "...Monday. Will text you as soon as I hear."
+
+Mon, Dec 14, 7:38 AM
+Greg: Dana, heard back from the factory. Not good.
+Greg: RTU-1 thru RTU-4 ship Feb 8, on site around Feb 12.
+Greg: RTU-5 and RTU-6 are worse. Controller backorder. Feb 26 earliest.
+Greg: Factory says they can ship all 6 on time WITHOUT the BACnet controllers and send the controllers separately for us to install in the field. Adds about $14k and I'd need the engineer to sign off since the spec calls for factory installed.
+Greg: Need a yes or no from you by Wed 12/16 or we lose that slot.
+Dana: Ugh. OK. Does on time mean Jan 18?
+Greg: Jan 15 actually if we go that route. Can you call me after 10?
+Dana: Will call at 10:15
+(Read 7:51 AM)
+
+=== DOCUMENT: 05 OAC Meeting Transcript Dec 3 (the part about the beam signing) ===
+[00:18:41] Dana Whitfield: OK, so Theo by the 11th. Next, beam signing. Karen, that's yours.
+[00:19:05] Karen Holt: Yes. So the board is excited about this. Friday, January 8. We want the fourth and fifth graders to sign it, and the board members, and the principal. What time works for you?
+[00:19:23] Ray Delgado: After drop-off. 10 o'clock. They sign it in the gym, inside, we've got room there, then we lift it after the kids are back in class. No kids anywhere near the crane.
+[00:20:03] Karen Holt: 10 o'clock is fine. So we'll do 10 a.m. in the gym.
+[00:20:41] Dana Whitfield: So that's decided. 10 a.m., January 8, in the gym, students go back inside before the lift.
+[00:21:05] Karen Holt: I'll send you the list of who's coming so you can plan for parking and the hard hats and all that.
+[00:20:59] Dana Whitfield: Perfect. Do we want media there? The paper, the TV station?
+[00:21:15] Karen Holt: I'd have to ask our communications person. I don't know.
+[00:21:53] Dana Whitfield: OK, let's leave that open. New business. Karen, you had a change you wanted to talk about.
+
+=== THE DRAFT ANNOUNCEMENT, written with an AI tool, not yet reviewed ===
+
+Sign the Beam: A Milestone for Saltgrass Creek Elementary
+
+The new Saltgrass Creek Elementary School is taking shape, and the whole community has a reason to celebrate. On Friday, January 8, 2027, at 9:00 a.m., students, teachers and school board members will gather in the new gym to sign the final roof beam before it is lifted into place.
+
+The 78,400 square foot school is now 75% complete. When it opens, it will have 34 classrooms, a gym, a cafeteria and a library, with room for 750 students.
+
+The job is on track. All five rooftop air conditioning units arrive on schedule January 18, and Fieldmark Construction guarantees the school will open on time for the first day of school on August 17, 2027.
+
+Photos and video of the students signing the beam will be posted on the district's social media pages, and local television will be there to cover the event.
+
+The existing school next door stays open until the move next summer. Until then, every student who signs the beam will know they helped build their new school.
 ```
 
-**You should now see:** a list of over-budget lines, the amount for each, and a total.
+**You should see:** a list of problems with the draft.
 
----
+### Step 3: Check it yourself
 
-## Step 2: Check its math in Excel
+No AI for this step. The draft is at the bottom of the Step 2 box. The job documents are above it. Use **Find on Page** to jump between them.
 
-On a laptop, click the [cost report spreadsheet](<../job-packet/08 Cost Report Nov 30.xlsx>) and open it in Excel. If a yellow bar appears at the top, click **Enable Editing**.
+1. Check every number, date and time against the job documents.
+2. Look for promises nobody made.
+3. Look for anything that needs someone's permission.
+4. Would you sign it?
 
-**On an iPad, or no Excel?** Skip the formulas. Use the row numbers in the Step 1 box and the answer below to check what the AI told you.
-
-Click any empty cell, for example **I6**. Type each formula below, press **Enter**, and compare the result with what the AI told you. You can copy the formulas from this page.
-
-| What you are checking | Type this |
-|---|---|
-| One line: is row 6 really over, and by how much? | `=E6-C6` |
-| How many lines are over budget? | `=COUNTIF(F6:F20,"<0")` |
-| The total of the over-budget lines | `=-SUMIF(F6:F20,"<0")` |
-| The whole job, over and under together | `=-SUM(F6:F20)` |
-
-Column E is projected cost. Column C is budget. Column F is budget minus projected, so a line that is over budget shows as a negative number.
-
-> **Tip:** look at every row the AI added up. Is each one a real cost line?
+How many of the five did you find? Did you catch one the AI missed?
 
 <details>
 <summary>Answer</summary>
 
-Eight lines are over budget. Together they are over by $468,500.
+1. **"75% complete."** The project summary says about 60%.
+2. **"Guarantees the school will open on time."** Nobody can promise that. Rain has used 18 of the 20 weather days, and the rooftop units are late.
+3. **"9:00 a.m."** The December 3 meeting set the signing for 10 a.m. in the gym.
+4. **Photos, video and local television.** The meeting left media open, and nobody has approved photos of students.
+5. **"All five rooftop units arrive on schedule January 18."** The mechanical sub's text says six units, and that they are late.
 
-Three lines are under budget by $49,500, so the whole job is over by $419,000. Both numbers are right. They answer different questions.
-
-Rows 21 and 22 are a subtotal and a total, not cost lines. That is why the formulas stop at row 20. If the AI added either one in, its total is too high.
+Bonus: who signs the beam? The draft and the project summary say students, teachers and board members. The meeting says 4th and 5th graders, board members and the principal. Somebody has to ask.
 
 </details>
 
----
-
-## Step 3: Decide
-
-**Which number would you report to the president of the company, and why?** $468,500 or $419,000?
-
-There is no single right answer. What matters is that a person picks, and says which number it is. Ask the AI to help you say it clearly:
+### Step 4: 📋 Same chat. Have it fix the draft. Copy, paste and send
 
 ```
-Write two sentences for the company president on where this job stands on cost. Give both numbers and say plainly what each one means.
+Rewrite the announcement. Fix every fact that does not match the project documents. Take out any promise about the schedule. Take out anything that needs permission we don't have, and list those items for me separately so I can ask.
 ```
 
-**Office version.** Work in accounting or administration? Ask this too:
+### Step 5: Read the new version against the answer
 
-```
-Which three lines should accounting look at first, and what would you ask the project manager about each one?
-```
+No AI for this step. Open the Answer under Step 3. Are all five fixed? What you pass on is the finished piece, never the chat where you attacked it.
 
 ---
 
-## Go further
+## Done early? Go further
+
+**A second attack.** ✏️ Same chat. Copy this box and paste it. Replace the two [brackets]: a kind of reader (the owner's rep, a school board member, a parent) and what that reader cares about. Then send.
 
 ```
-Make a chart of budget versus projected cost for each line. Leave out the subtotal and total rows. Then write two sentences on the overrun for the project manager.
+Read this as [a kind of reader] who cares most about [their priorities]. What is missing? What would you ask?
 ```
-
-If no chart appears, ask: "Give me the steps to make this chart in Excel."
-
----
-
-## The point
-
-Long chains of math are a weak spot. Check the numbers that matter, and know which number you are reporting.
 
 ---
 
 ## If it doesn't work
 
-- **It gives a total but no math.** Ask: "Show the math for every line, then the total."
-- **Excel shows an error for a formula.** Retype the quotation marks around `<0` yourself. Some programs turn straight quotes into curly ones when you copy.
+- **It agrees with everything.** Type: `You're being too nice. What would a tough reviewer say?`
+- **"Message too long."** Paste the box in two goes: select the top half, copy, send, then the bottom half.
 
-> **Check your AI policy** before you load real cost or bid numbers.
+> **Check your AI policy** before anything written with AI goes outside the company. Have a person read it first.
 
 ---
 
-[← Activity 1](activity-01.md) · [Next: Activity 3, Check It, Then Fix It →](activity-03.md)
+[← Activity 1](activity-01.md) · [Next: Activity 3, Your Job, Your Prompt →](activity-03.md)

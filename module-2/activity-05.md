@@ -1,60 +1,74 @@
-# Demo and check: What's Being Built Out West
+# Activity 5: Look It Up, Then Open the Link
 
-**Module 2: Beyond the Chat Box**
+**Module 2: Beyond the Chat Box** · About 6 minutes
 
-Research mode searches many sources, reads them, and writes a report with links. A full run can take a while, so in class your instructor shows how one starts and then opens a briefing that was run before class. Your job is the part that matters most: check one claim at its source.
+> **The one thing:** For anything recent, make it search. Then open the link.
 
-> **Starting fresh?**
->
-> You need nothing from earlier activities. Open the [research briefing](research-briefing.md) and go to "Your turn" below.
+An AI learned from text up to a certain date. That is its **cutoff date**. It knows nothing after that unless it searches the web. You will ask the same question two ways and see the difference. Then you check one answer at its source.
+
+The question is about your own backyard, so you can tell when it is wrong.
+
+> 📋 means **copy the gray box, paste it into your chat, and send.** To copy, tap the two-squares icon in the top right corner of the box. ✏️ means **you type something of your own** before you send.
 
 ---
 
-## Watch: how a research run starts
+## Steps
 
-Your instructor turns on research mode (it may be called deep research in your tool) and sends this prompt. Look for the switch under the plus sign or the tools menu next to the message box.
+### Step 1: Open a new chat
 
-You don't need to copy this one. It's here so you can see what was sent.
+You can start here. You don't need anything from an earlier activity.
+
+### Step 2: 📋 Copy this box, paste it, and send
+
+This asks it to answer from memory, with no searching.
 
 ```
-Goal: a one-page briefing on major development under way or announced in far west Fort Worth and the Aledo area, along I-20 and I-30 west of Loop 820.
-Reader: a commercial contractor deciding where to look for work over the next three years.
-Process: use news, city, county and school district sources from the last two years. Skip real estate listings. Put the developments in a table: name, who is behind it, size, and where it stands (announced, approved, or under construction). Then list the public projects that follow the rooftops, such as schools, roads, fire stations and utilities. End with three takeaways.
-Check: give a link and a date for every fact. Mark anything older than a year.
+Do not search the web for this one. Answer only from what you already know.
+
+What is being built right now at Walsh Ranch in west Fort Worth? Then tell me the most recent month and year you have information about.
 ```
 
-Some tools show a research plan or ask a question or two before they start.
+**You should see:** an answer that is vague or out of date, and a month and year. That date is roughly its cutoff. Everything after it is blank.
+
+### Step 3: 📋 Same chat. Copy, paste and send
+
+Now it searches. If your AI app has a **Search** or **Web** switch near the message box, turn it on first.
+
+```
+Now search the web. List five things being built or planned at Walsh Ranch in west Fort Worth. Put them in a table: what it is, who is behind it, where it stands, and a link with the date of the source. Mark any source older than a year.
+```
+
+**You should see:** a table of five projects, each with a link and a date.
+
+### Step 4: Open one link
+
+No AI for this step. Pick one row about a place you know. Tap its link and read the page.
+
+- Does the page say what the AI said?
+- How old is the page? Is it old news shown as current?
+
+### Step 5: Decide
+
+No AI for this step. Would you repeat that fact to your boss? Yes, because you saw it on the page. Or no, because the page didn't say it. Be ready to say which one, and why.
 
 ---
 
-## Your turn: check one claim
+## Done early? Go further
 
-Open the [research briefing](research-briefing.md) your instructor ran before class.
+**Your own question.** ✏️ Same chat. Type a question about something recent that you already know the answer to: a project in your town, a road that just opened, a new rule. End it with `Search the web and give me a link and a date for each fact.` Then open one link.
 
-1. **Pick one fact** in the briefing. Choose one about a place you know.
-2. **Open its link.**
-3. **Read the page.** Does it say what the briefing says? If the page doesn't say it, that fact is out.
-4. **Look at the date.** Is it old news presented as current?
-
-**You should now see:** one fact you confirmed with your own eyes, or one you would not repeat.
-
-You live and work here. What did the briefing miss?
+**Research mode.** Some AI apps can run a long search that reads dozens of pages and writes a report. It takes a while, and not every plan has it. Running one is [homework](../homework/run-your-own-research.md).
 
 ---
 
-## Homework
+## If it doesn't work
 
-Run the research yourself, on this topic or one of your own. The [homework page](../homework/run-your-own-research.md) has the prompt above, a version for preparing to meet someone, and a version for a school district's bond program.
+- **It searched in Step 2 anyway.** That's fine. Type: `What is your training cutoff date?` and go on to Step 3.
+- **No links in Step 3.** Type: `Give me the link and the date for each one.`
+- **A link won't open, or opens the wrong page.** That fact is out. Pick another row.
+- **Your app can't search.** Look on with a neighbor for Steps 3 and 4.
 
----
-
-## The point
-
-Research mode saves an hour of searching. You still open the links.
-
-> **Passing comment:** some tools answer only from documents you load, and can read a summary aloud for the drive to the site.
-
-> **Check your AI policy** before you put anything about a real job into a research request.
+> **Check your AI policy** before you put anything about a real job into a search or research request.
 
 ---
 

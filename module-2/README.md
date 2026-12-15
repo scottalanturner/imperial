@@ -1,17 +1,27 @@
 # Module 2: Beyond the Chat Box
 
-Use AI for more than writing: meetings, decisions, pictures and research. Then catch it when it makes things up.
+Use AI for more than writing: meetings, decisions, pictures and looking things up. Then catch it when it makes things up.
 
 Most of these activities follow one problem through the morning: the rooftop units are late.
 
-| | Activity |
-|---|---|
-| 1 | [Meeting to Action](activity-01.md) |
-| 2 | [Plan B](activity-02.md) |
-| 3 | [Show It, Don't Describe It](activity-03.md) |
-| 4 | [Catch It Making Things Up](activity-04.md) |
-| Demo and check | [What's Being Built Out West](activity-05.md). Your instructor shows a research run. You check one claim. |
+| | Activity | The one thing |
+|---|---|---|
+| 1 | [Meeting to Action](activity-01.md) | The AI makes the list fast. You check the dates. |
+| 2 | [Plan B](activity-02.md) | The AI gives you options. You make the call. |
+| 3 | [Show It, Don't Describe It](activity-03.md) | A picture is faster than typing it out. |
+| 4 | [Catch It Making Things Up](activity-04.md) | It sounds the same when it is wrong. |
+| 5 | [Look It Up, Then Open the Link](activity-05.md) | For anything recent, make it search. Then open the link. |
 
-Every activity opens with a **Starting fresh?** box. If you missed an activity or something didn't work, open a new chat and jump back in.
+You can start any activity with a new chat. You never need the activity before it.
 
-Everything you need is on each activity page. Every gray box has a **Copy** button and already holds the job documents it needs, so there is nothing to download. Tap **Copy**, paste into your AI chat, and send. This module adds two new job documents: an OAC meeting transcript and a text thread from the mechanical sub.
+## How to copy and paste
+
+Every activity is a list of numbered steps. Most steps have a gray box.
+
+- 📋 means **copy the gray box, paste it into your AI chat, and send.**
+- ✏️ means **you type something of your own** before you send. The step tells you what.
+- To copy a box, tap the **two-squares icon** in its top right corner. Can't see it? Press and hold inside the box, choose **Select All**, then **Copy**.
+- To paste on an iPad, tap the message box, tap it again, and choose **Paste**. On a laptop, click in the message box and press **Ctrl + V** (Command + V on a Mac).
+- "Same chat" means keep going where you are. "New chat" means start a fresh one.
+
+The gray boxes already hold the made-up job documents each activity needs. There is nothing to download.

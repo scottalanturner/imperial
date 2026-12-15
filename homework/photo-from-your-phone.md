@@ -2,13 +2,15 @@
 
 **About 5 minutes**
 
+> **The one thing:** It can read a photo, and it can misread one.
+
 In class the AI read a screenshot. It can read a photo too: a job site condition, an equipment label, a whiteboard, a page of your handwriting.
 
 ---
 
 ## What you need
 
-- Your phone, with your company AI tool on it and signed in to your company account
+- Your phone, with your AI app on it and signed in to your company account
 - No app on your phone, or can't sign in? Take the photo, send it to your laptop, and attach it there.
 
 ---

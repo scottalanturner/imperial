@@ -2,7 +2,9 @@
 
 **About 15 minutes, most of it waiting**
 
-In class you watched a research run start and checked one claim from a finished briefing. Now run one yourself, start to finish.
+> **The one thing:** Research mode saves an hour of searching. You still open the links.
+
+In class you made the AI search the web and opened a link. Research mode goes further. Run one yourself, start to finish.
 
 Research mode searches many sources, reads them, and writes a report with links. A run can take anywhere from a few minutes to much longer, so start it and do something else.
 
@@ -10,7 +12,7 @@ Research mode searches many sources, reads them, and writes a report with links.
 
 ## What you need
 
-- Your company AI account, with research mode turned on (it may be called deep research)
+- Your AI app, with research mode turned on (it may be called deep research)
 - A scrap of paper
 
 ---
@@ -45,7 +47,7 @@ When the briefing is ready:
 1. **Grade it against your list.** Did it find your three? What did it miss?
 2. **Open three links.** If the page doesn't say what the briefing says, that fact is out.
 3. **Look at the dates.** Is anything old news presented as current?
-4. **Compare it with the class briefing.** Open the [research briefing](../module-2/research-briefing.md) from class. Same prompt, different run. What is different?
+4. **Compare it with a finished one.** Open this [research briefing](../module-2/research-briefing.md), made from the same prompt on December 13, 2026. Same prompt, different run. What is different?
 
 **You should now see:** at least one thing you didn't know, and at least one thing you would not repeat without checking.
 

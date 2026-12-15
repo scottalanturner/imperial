@@ -2,6 +2,8 @@
 
 **About 15 minutes**
 
+> **The one thing:** It gets you a strong first version. It is yours once you have checked it.
+
 Make something you would put your name on. Then check it the way you checked the draft announcement in class.
 
 > **Pick the model first.** For a big piece where quality beats speed, switch to the most capable model your tool offers.
