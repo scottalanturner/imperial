@@ -62,8 +62,6 @@ Right now the AI only remembers this inside this one chat. Many AI apps have a p
 
 **No place to save it?** Keep your four lines in a note. Paste them at the start of a chat whenever you want answers that fit you.
 
-Keep this chat open. Your four lines are a good start for the next activity.
-
 ---
 
 ## Done early? Go further
@@ -81,4 +79,4 @@ Keep this chat open. Your four lines are a good start for the next activity.
 
 ---
 
-[← Back to Module 3](README.md) · [Next: Activity 2, Your Job, Your Prompt →](activity-02.md)
+[← Back to Module 3](README.md) · [Next: Activity 2, Triage the Inbox →](activity-02.md)

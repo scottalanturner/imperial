@@ -1,21 +1,15 @@
 # Module 3: Make It, Check It, Share It
 
-Make the AI fit your job, practice a hard conversation, and write a prompt for your own work.
+Make the AI fit your job, sort an inbox, find where it can save you time, compare quotes, and learn something new fast.
 
 | | Activity | The one thing |
 |---|---|---|
 | 1 | [Teach It Who You Are](activity-01.md) | Tell it who you are once, and every answer fits you better. |
-| 2 | [Your Job, Your Prompt](activity-02.md) | You leave with one prompt for your own real work. |
-| 3 | [Practice the Hard Conversation](activity-03.md) | It's not only a writer. It's a practice partner for the call you're dreading. |
+| 2 | [Triage the Inbox](activity-02.md) | It sorts the pile fast. You still check what it put at the bottom. |
+| 3 | [How AI Can Help You](activity-03.md) | It can find the work it can help with. You decide what's worth trying. |
 | Demo | [Slides From the Job File](demo-slides-from-the-job-file.md). Your instructor shows it. | The AI can turn your documents into a first-draft deck. You check every slide. |
-| 4 | [Lightning Round](activity-04.md) | Same AI, four different jobs in a few minutes. |
-
-**If there's time, or after class:**
-
-| | Extra | The one thing |
-|---|---|---|
-| Extra | [Choose One: RFI, RFQ Checklist, or Lookahead Check](extra-choose-one.md) | Check what the AI left out, not only what it wrote. |
-| Extra | [Check It, Then Fix It](extra-check-it-then-fix-it.md) | "AI checked it" is not "someone checked it." |
+| 4 | [Level the Bids](activity-04.md) | The lowest number isn't always the lowest price. Make it show the math. |
+| 5 | [Get Up to Speed Fast](activity-05.md) | Get the simple version first. Then ask what it left out. |
 
 You can start any activity with a new chat. You never need the activity before it.
 
