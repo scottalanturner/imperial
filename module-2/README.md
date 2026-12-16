@@ -1,6 +1,6 @@
 # Module 2: Beyond the Chat Box
 
-Use AI for more than writing: meetings, decisions, pictures and looking things up. Then catch it when it makes things up.
+Use AI for more than writing: meetings, decisions, pictures and looking things up.
 
 Most of these activities follow one problem through the morning: the rooftop units are late.
 
@@ -8,9 +8,11 @@ Most of these activities follow one problem through the morning: the rooftop uni
 |---|---|---|
 | 1 | [Meeting to Action](activity-01.md) | The AI makes the list fast. You check the dates. |
 | 2 | [Plan B](activity-02.md) | The AI gives you options. You make the call. |
-| 3 | [Show It, Don't Describe It](activity-03.md) | A picture is faster than typing it out. |
-| 4 | [Catch It Making Things Up](activity-04.md) | It sounds the same when it is wrong. |
-| 5 | [Look It Up, Then Open the Link](activity-05.md) | For anything recent, make it search. Then open the link. |
+| 3 | [Show It, Don't Describe It](activity-03.md) | A picture is faster than typing it out. And it can still misread one. |
+| Demo | Catch It Making Things Up (instructor). [Try it yourself after class](activity-04.md). | It sounds the same when it is wrong. |
+| 4 | [Look It Up, Then Open the Link](activity-05.md) | For anything recent, make it search. Then open the link. |
+| Demo | Connect your other programs. Your instructor shows it. | Read what you are letting it see and do before you click allow. |
+| Demo | Let it use the browser. Your instructor shows it. | This AI takes actions, not just writes. |
 
 You can start any activity with a new chat. You never need the activity before it.
 

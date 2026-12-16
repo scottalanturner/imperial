@@ -6,9 +6,9 @@ Everything from the class lives here, so you can come back to it after the class
 
 | | |
 |---|---|
-| **[Module 1: Make It Yours](module-1/README.md)** | 6 activities |
-| **[Module 2: Beyond the Chat Box](module-2/README.md)** | 5 activities |
-| **[Module 3: Make It, Check It, Share It](module-3/README.md)** | 3 activities and a demo |
+| **[Module 1: Make It Yours](module-1/README.md)** | 5 activities and a demo |
+| **[Module 2: Beyond the Chat Box](module-2/README.md)** | 4 activities and three demos |
+| **[Module 3: Make It, Check It, Share It](module-3/README.md)** | 4 activities, a demo, and two extras |
 | **[Homework](homework/README.md)** | 6 more to try on your own time |
 
 ## How to copy and paste

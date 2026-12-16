@@ -9,8 +9,7 @@ Get a first win, learn the one pattern, and hand the AI the job's documents.
 | 2 | [Fix the Ask](activity-02.md) | The answer is only as good as the ask. |
 | 3 | [Hand It the Job File](activity-03.md) | Give the AI your documents, and it answers from them instead of guessing. |
 | 4 | [Ask the Spec, Then Prove It](activity-04.md) | Make it show where the answer came from. Then look yourself. |
-| 5 | [Teach It Who You Are](activity-05.md) | Tell it who you are once, and every answer fits you better. |
-| 6 | [Ramble to Report](activity-06.md) | The AI writes the report fast. You make sure every number is real. |
+| 5 | [Ramble to Report](activity-05.md) | The AI writes the report fast. You make sure every number is real. |
 
 You can start any activity with a new chat. You never need the activity before it.
 

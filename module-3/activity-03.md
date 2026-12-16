@@ -1,10 +1,10 @@
-# Activity 3: Your Job, Your Prompt
+# Activity 3: Practice the Hard Conversation
 
-**Module 3: Make It, Check It, Share It** · About 10 minutes
+**Module 3: Make It, Check It, Share It** · About 8 minutes
 
-> **The one thing:** You leave with one prompt for your own real work.
+> **The one thing:** It's not only a writer. It's a practice partner for the call you're dreading.
 
-Think of one task on your plate most weeks that you would gladly hand off. Now write the prompt for it. This is the one activity today where you do most of the typing.
+The AI plays someone on the job who is not happy. You play the project manager for the general contractor. Your goal is to get a real answer out of them without making a promise you can't keep.
 
 > 📋 means **copy the gray box, paste it into your chat, and send.** To copy, tap the two-squares icon in the top right corner of the box. ✏️ means **you type something of your own** before you send.
 
@@ -12,71 +12,88 @@ Think of one task on your plate most weeks that you would gladly hand off. Now w
 
 ## Steps
 
-### Step 1: Pick your task
+### Step 1: Open a new chat
 
-No AI for this step. One thing you do most weeks: a report, an email you dread, a checklist, a summary.
+### Step 2: Pick who you call. Read what you know
 
-### Step 2: Open a new chat
+**A. Tasha, the drywall sub.** What you know:
 
-### Step 3: ✏️ Copy the first box below and paste it. Replace every [bracket] with your own words. Then send
+- She promised 14 people on the second floor. She has 6.
+- Rooms 201 to 214 have an above-ceiling inspection on December 21.
+- If her crew isn't back to 14 by Monday 12/14, the contract (Article 9) lets you bring in a second crew and backcharge her.
+- A lift of her drywall board is blocking the east stair, which is an exit. This is the second time.
 
-Describe the task. Don't paste in any real company information today.
+**B. Karen, the school district's representative.** What you know:
 
-```
-Goal: [what I am really trying to get done]
-Reader: [who reads it, and what they decide from it]
-Process: first tell me how an experienced [role] would approach this. Then follow those steps.
-Check: [what to flag for me to verify before it leaves my hands]
-Ask me any questions you need answered before you start.
-```
+- Four rooftop units now ship February 8. Two more ship February 26 at the earliest.
+- All six can ship on time, January 15, if the engineer approves installing the controllers in the field. That adds about $14,000. You need a decision by Wednesday 12/16.
+- Rain has used 18 of the 20 weather days in the schedule.
+- The first day of school is August 17. Nobody can promise it today.
 
-**Example of a filled-in one:**
+### Step 3: 📋 Copy the box for your pick, paste it, and send
 
-- Goal: a weekly update email to the owner on the school job.
-- Reader: the owner's rep, who decides if anything needs their attention.
-- Process: first tell me how an experienced project manager would approach this. Then follow those steps.
-- Check: any date or dollar figure.
-
-`[role]` is a job title, like project manager or estimator.
-
-> **On an iPad,** changing brackets inside the message box can be fiddly. It is fine to type your own lines instead. Start three lines with Goal, Reader and Check, in your own words. For Process, type: `first tell me how an experienced [your job title] would approach this. Then follow those steps.` End with: `Ask me any questions you need answered before you start.`
-
-**Stuck on what to write?** Use this box instead. Replace `[task]` with your task and send. The AI will ask you questions.
+**A. Tasha**
 
 ```
-I need to [task]. Before you start, ask me one question at a time until you have enough information to do an excellent job. Then summarize what you understand and wait for my approval.
+Let's role-play a phone call. You are Tasha Brooks, project manager for Ridgeway Interiors, the framing and drywall sub on an elementary school job. Your crew on the second floor is down to 6 people. You promised 14. Two other jobs are pulling your people, and you feel the general contractor is being unfair.
+
+I am the general contractor's project manager, and I am calling you.
+
+Stay in character. Make excuses and push back. Only commit to a crew number and a date if I am clear, firm and give you a good reason to. Keep each reply to two or three sentences, like a real phone call. Do not coach me.
+
+When I type END, step out of character and grade me: what worked, what didn't, and one thing I should have said differently.
+
+Start the call by answering the phone.
 ```
 
-### Step 4: ✏️ Same chat. Answer its questions, if it asks any
-
-Type short answers. Use made-up details for now. If it gives you a summary and waits, type: `Yes, go ahead.` If it went straight to a draft, skip the questions and read the draft. Is it close to something you could use?
-
-### Step 5: 📋 Same chat. Make it reusable. Copy, paste and send
+**B. Karen**
 
 ```
-Turn this task, including what I told you in my answers, into one prompt I can reuse every time I do it. Put [brackets] where the details change. Then list what I need to have ready before I use it.
+Let's role-play a phone call. You are Karen Holt, the school district's bond program manager for a new elementary school. You just heard the rooftop units are late. The school board meets Thursday, and you want a promise that the school opens in August.
+
+I work for the general contractor, and I am calling you.
+
+Stay in character. Keep pushing for a guarantee. Get frustrated if I dodge. Calm down only if I am honest and give you something real to take to the board. Keep each reply to two or three sentences, like a real phone call. Do not coach me.
+
+When I type END, step out of character and grade me: did I stay honest without promising August, and what should I have said differently?
+
+Start the call by answering the phone.
 ```
 
-**You should see:** your prompt rewritten with [brackets] where the details change, and a list of what to have ready.
+### Step 4: ✏️ Talk to them
 
-### Step 6: Save it
+Type your side like you are on the phone. Go back and forth four to six times. Short replies are fine. If your microphone already works, talk instead of typing.
 
-No AI for this step. Copy the AI's answer. The copy icon under the answer works, or press and hold to select it. Paste it somewhere you will find it tomorrow: a note, a document, or an email to yourself.
+### Step 5: 📋 Same chat. Get your grade
+
+```
+END
+```
+
+**You should see:** the AI out of character, with what worked, what didn't, and one better line.
 
 ---
 
-## Before you leave, you should be able to say
+## Done early? Go further
 
-1. **The task.** One thing you do most weeks.
-2. **The prompt.** Saved where you will find it tomorrow.
-3. **What it needs from you.** The notes, files or facts you have to give it.
-4. **How you will check the answer.** Against what source, and who else reads it.
-5. **Whether you are allowed.** Check your AI policy before you use it with real information.
+**Switch sides.** 📋 Same chat:
+
+```
+Now switch. You play me, and I'll play the other person. Show me how a great project manager would handle this call.
+```
+
+**Your own hard call.** ✏️ New chat. Describe a conversation you have coming up, with made-up names. Ask the AI to play the other person and push back the way they would.
 
 ---
 
-## That's Module 3
+## If it doesn't work
 
-Keep going after class with the [homework](../homework/README.md).
+- **It's too nice and agrees right away.** Type: `Be tougher. Push back the way a real person under pressure would.`
+- **It writes both sides of the call.** Type: `Only play your character. Wait for me to reply.`
+- **It coaches you in the middle.** Type: `Stay in character until I type END.`
 
-[← Activity 2](activity-02.md) · [Back to Module 3](README.md)
+> **Check your AI policy** before you practice a real conversation. Change the names and leave out company details.
+
+---
+
+[← Activity 2](activity-02.md) · [Back to Module 3](README.md) · [Next: Activity 4, Lightning Round →](activity-04.md)

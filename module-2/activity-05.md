@@ -1,4 +1,4 @@
-# Activity 5: Look It Up, Then Open the Link
+# Activity 4: Look It Up, Then Open the Link
 
 **Module 2: Beyond the Chat Box** · About 10 minutes
 
@@ -78,4 +78,4 @@ No AI for this step. Would you repeat that fact to your boss? Yes, because you s
 
 ## That's Module 2
 
-[← Activity 4](activity-04.md) · [Back to Module 2](README.md) · [Next: Module 3, Make It, Check It, Share It →](../module-3/README.md)
+[← Activity 3](activity-03.md) · [Back to Module 2](README.md) · [Next: Module 3, Make It, Check It, Share It →](../module-3/README.md)

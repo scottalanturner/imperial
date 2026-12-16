@@ -1,13 +1,21 @@
 # Module 3: Make It, Check It, Share It
 
-Make real work products, check them hard, and write a prompt for your own job.
+Make the AI fit your job, practice a hard conversation, and write a prompt for your own work.
 
 | | Activity | The one thing |
 |---|---|---|
-| 1 | [Choose One: RFI, RFQ Checklist, or Lookahead Check](activity-01.md) | Check what the AI left out, not only what it wrote. |
-| 2 | [Check It, Then Fix It](activity-02.md) | "AI checked it" is not "someone checked it." |
+| 1 | [Teach It Who You Are](activity-01.md) | Tell it who you are once, and every answer fits you better. |
+| 2 | [Your Job, Your Prompt](activity-02.md) | You leave with one prompt for your own real work. |
+| 3 | [Practice the Hard Conversation](activity-03.md) | It's not only a writer. It's a practice partner for the call you're dreading. |
 | Demo | [Slides From the Job File](demo-slides-from-the-job-file.md). Your instructor shows it. | The AI can turn your documents into a first-draft deck. You check every slide. |
-| 3 | [Your Job, Your Prompt](activity-03.md) | You leave with one prompt for your own real work. |
+| 4 | [Lightning Round](activity-04.md) | Same AI, four different jobs in a few minutes. |
+
+**If there's time, or after class:**
+
+| | Extra | The one thing |
+|---|---|---|
+| Extra | [Choose One: RFI, RFQ Checklist, or Lookahead Check](extra-choose-one.md) | Check what the AI left out, not only what it wrote. |
+| Extra | [Check It, Then Fix It](extra-check-it-then-fix-it.md) | "AI checked it" is not "someone checked it." |
 
 You can start any activity with a new chat. You never need the activity before it.
 

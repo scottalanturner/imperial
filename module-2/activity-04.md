@@ -1,6 +1,6 @@
-# Activity 4: Catch It Making Things Up
+# Try It After Class: Catch It Making Things Up
 
-**Module 2: Beyond the Chat Box** · About 8 minutes
+**Module 2: Beyond the Chat Box** · Homework, about 8 minutes. In class this is an instructor demo.
 
 > **The one thing:** It sounds the same when it is wrong.
 
@@ -134,4 +134,4 @@ Show me where in the documents you found that number.
 
 ---
 
-[← Activity 3](activity-03.md) · [Next: Activity 5, Look It Up, Then Open the Link →](activity-05.md)
+[Back to Module 2](README.md)
