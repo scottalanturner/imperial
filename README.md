@@ -23,6 +23,10 @@ Every activity is a list of numbered steps. Most steps have a gray box.
 
 The gray boxes already hold the made-up job documents each activity needs. There is nothing to download.
 
+## After the class
+
+The class is over, and these materials are final. This page stays online, so bookmark it and come back whenever you want to redo an activity or try the homework.
+
 ## What else is here
 
 - **Slides.** The class slides as PDFs: [Module 1](<slides/Module 1.pdf>) (with the opening), [Module 2](<slides/Module 2.pdf>), and [Module 3](<slides/Module 3.pdf>) (with the close).
